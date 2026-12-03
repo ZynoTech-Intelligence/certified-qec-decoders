@@ -1,0 +1,17 @@
+{
+ "model": "uniform",
+ "d": 5,
+ "w_max": 4,
+ "N": 1677,
+ "n_det": 120,
+ "T2_keys": 1312779,
+ "T2_build_s": 0.9,
+ "collision_found_upto4": null,
+ "e0_done": 139,
+ "starts": 139,
+ "nodes": 139,
+ "lookups": 6326,
+ "total_s": 0.9,
+ "hits": [],
+ "result": "PROVEN: no undetectable logical error of size <= 4"
+}

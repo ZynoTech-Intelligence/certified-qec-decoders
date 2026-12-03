@@ -1,0 +1,52 @@
+{
+ "5": {
+  "failing_pairs": 27,
+  "failing": {
+   "runs": [
+    "cpu_b1",
+    "cpu_b7",
+    "cpu_b1024",
+    "cuda_b1",
+    "cuda_b7",
+    "cuda_b1024"
+   ],
+   "max_abs_logit_diff": 2.384185791015625e-06,
+   "prediction_changes": 0,
+   "wrong_in_every_run": 27
+  },
+  "random": {
+   "runs": [
+    "cpu_b1024",
+    "cuda_b1024"
+   ],
+   "max_abs_logit_diff": 1.7642974853515625e-05,
+   "prediction_changes": 0,
+   "wrong_in_every_run": 0
+  }
+ },
+ "7": {
+  "failing_pairs": 8,
+  "failing": {
+   "runs": [
+    "cpu_b1",
+    "cpu_b7",
+    "cpu_b1024",
+    "cuda_b1",
+    "cuda_b7",
+    "cuda_b1024"
+   ],
+   "max_abs_logit_diff": 7.653236389160156e-05,
+   "prediction_changes": 0,
+   "wrong_in_every_run": 8
+  },
+  "random": {
+   "runs": [
+    "cpu_b1024",
+    "cuda_b1024"
+   ],
+   "max_abs_logit_diff": 0.0002288818359375,
+   "prediction_changes": 0,
+   "wrong_in_every_run": 0
+  }
+ }
+}

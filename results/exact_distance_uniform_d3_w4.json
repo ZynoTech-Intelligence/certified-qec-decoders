@@ -1,0 +1,14 @@
+{
+ "model": "uniform",
+ "d": 3,
+ "w_max": 4,
+ "N": 219,
+ "n_det": 24,
+ "T2_keys": 13051,
+ "T2_build_s": 0.0,
+ "collision_found_upto4": [
+  0,
+  1
+ ],
+ "result": "logical error of size <= 4 exists (T2 collision)"
+}

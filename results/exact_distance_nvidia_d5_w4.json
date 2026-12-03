@@ -1,0 +1,17 @@
+{
+ "model": "nvidia",
+ "d": 5,
+ "w_max": 4,
+ "N": 1687,
+ "n_det": 120,
+ "T2_keys": 1023679,
+ "T2_build_s": 0.8,
+ "collision_found_upto4": null,
+ "e0_done": 147,
+ "starts": 147,
+ "nodes": 147,
+ "lookups": 7729,
+ "total_s": 0.8,
+ "hits": [],
+ "result": "PROVEN: no undetectable logical error of size <= 4"
+}

@@ -1,0 +1,23 @@
+{
+ "model": "uniform",
+ "d": 5,
+ "w_max": 5,
+ "N": 1677,
+ "n_det": 120,
+ "T2_keys": 1312779,
+ "T2_build_s": 0.9,
+ "collision_found_upto4": null,
+ "e0_done": null,
+ "starts": 139,
+ "nodes": 9,
+ "lookups": 118,
+ "total_s": 0.9,
+ "hits": [
+  [
+   9,
+   8,
+   "<=3 more"
+  ]
+ ],
+ "result": "logical error of size <= 5 found"
+}
