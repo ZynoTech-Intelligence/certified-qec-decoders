@@ -1,0 +1,13 @@
+stim
+pymatching
+numpy
+scipy
+torch
+torch_geometric
+matplotlib
+pytest
+# NVIDIA pre-decoder experiments only:
+huggingface_hub
+safetensors
+omegaconf
+hydra-core

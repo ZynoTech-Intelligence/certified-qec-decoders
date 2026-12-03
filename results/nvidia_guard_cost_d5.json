@@ -1,0 +1,32 @@
+[
+ {
+  "p": 0.001,
+  "shots": 500000,
+  "PyMatching": 0.000222,
+  "PyMatching+guard": 0.000222,
+  "Fast": 0.00015,
+  "Fast+guard": 0.000148,
+  "Accurate": 0.000116,
+  "Accurate+guard": 0.000116
+ },
+ {
+  "p": 0.002,
+  "shots": 500000,
+  "PyMatching": 0.001678,
+  "PyMatching+guard": 0.001674,
+  "Fast": 0.001284,
+  "Fast+guard": 0.001272,
+  "Accurate": 0.001056,
+  "Accurate+guard": 0.00104
+ },
+ {
+  "p": 0.003,
+  "shots": 500000,
+  "PyMatching": 0.005392,
+  "PyMatching+guard": 0.00539,
+  "Fast": 0.0039,
+  "Fast+guard": 0.0039,
+  "Accurate": 0.00331,
+  "Accurate+guard": 0.00331
+ }
+]

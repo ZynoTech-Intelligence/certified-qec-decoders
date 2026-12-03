@@ -1,0 +1,1366 @@
+{
+ "lange_d5_pairs": {
+  "summary": {
+   "n": 27,
+   "true_no_flip": 23,
+   "share_detector": 21,
+   "mwpm_correct": 27,
+   "touches_time_boundary": 17,
+   "syndrome_weight": {
+    "2": 4,
+    "3": 3,
+    "4": 3,
+    "5": 5,
+    "6": 12
+   },
+   "type_combos": {
+    "multi + multi": 14,
+    "multi + space-time": 9,
+    "space-time + space-time": 4
+   },
+   "distinct_faults": 36,
+   "max_fault_multiplicity": 3,
+   "abs_logit_median": 0.37060296535491943,
+   "abs_logit_max": 1.508489966392517
+  },
+  "rows": [
+   {
+    "faults": [
+     66,
+     82
+    ],
+    "types": [
+     "multi",
+     "multi"
+    ],
+    "n_det": [
+     3,
+     3
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.0668,
+     0.0668
+    ],
+    "share_detector": true,
+    "syndrome_weight": 4,
+    "rounds": [
+     0,
+     1
+    ],
+    "touches_time_boundary": true,
+    "true_flip": 0,
+    "logit": 0.3285794258117676,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     66,
+     311
+    ],
+    "types": [
+     "multi",
+     "multi"
+    ],
+    "n_det": [
+     3,
+     4
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.0668,
+     0.0668
+    ],
+    "share_detector": true,
+    "syndrome_weight": 5,
+    "rounds": [
+     0,
+     1
+    ],
+    "touches_time_boundary": true,
+    "true_flip": 0,
+    "logit": 1.2594468593597412,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     66,
+     330
+    ],
+    "types": [
+     "multi",
+     "space-time"
+    ],
+    "n_det": [
+     3,
+     2
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.0668,
+     0.1335
+    ],
+    "share_detector": true,
+    "syndrome_weight": 3,
+    "rounds": [
+     0,
+     1,
+     2
+    ],
+    "touches_time_boundary": true,
+    "true_flip": 0,
+    "logit": 1.508489966392517,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     74,
+     311
+    ],
+    "types": [
+     "space-time",
+     "multi"
+    ],
+    "n_det": [
+     2,
+     4
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.2003,
+     0.0668
+    ],
+    "share_detector": true,
+    "syndrome_weight": 4,
+    "rounds": [
+     0,
+     1
+    ],
+    "touches_time_boundary": true,
+    "true_flip": 0,
+    "logit": 0.8111032843589783,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     74,
+     330
+    ],
+    "types": [
+     "space-time",
+     "space-time"
+    ],
+    "n_det": [
+     2,
+     2
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.2003,
+     0.1335
+    ],
+    "share_detector": true,
+    "syndrome_weight": 2,
+    "rounds": [
+     0,
+     2
+    ],
+    "touches_time_boundary": true,
+    "true_flip": 0,
+    "logit": 0.8639252781867981,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     74,
+     342
+    ],
+    "types": [
+     "space-time",
+     "multi"
+    ],
+    "n_det": [
+     2,
+     4
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.2003,
+     0.0668
+    ],
+    "share_detector": false,
+    "syndrome_weight": 6,
+    "rounds": [
+     0,
+     1
+    ],
+    "touches_time_boundary": true,
+    "true_flip": 0,
+    "logit": 0.2758616805076599,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     107,
+     432
+    ],
+    "types": [
+     "multi",
+     "multi"
+    ],
+    "n_det": [
+     3,
+     4
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.0668,
+     0.0668
+    ],
+    "share_detector": true,
+    "syndrome_weight": 5,
+    "rounds": [
+     0,
+     1
+    ],
+    "touches_time_boundary": true,
+    "true_flip": 0,
+    "logit": 0.44120967388153076,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     107,
+     449
+    ],
+    "types": [
+     "multi",
+     "space-time"
+    ],
+    "n_det": [
+     3,
+     2
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.0668,
+     0.1335
+    ],
+    "share_detector": true,
+    "syndrome_weight": 3,
+    "rounds": [
+     0,
+     1,
+     2
+    ],
+    "touches_time_boundary": true,
+    "true_flip": 0,
+    "logit": 0.32589125633239746,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     113,
+     432
+    ],
+    "types": [
+     "space-time",
+     "multi"
+    ],
+    "n_det": [
+     2,
+     4
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.2003,
+     0.0668
+    ],
+    "share_detector": true,
+    "syndrome_weight": 4,
+    "rounds": [
+     0,
+     1
+    ],
+    "touches_time_boundary": true,
+    "true_flip": 0,
+    "logit": 0.5144854187965393,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     113,
+     449
+    ],
+    "types": [
+     "space-time",
+     "space-time"
+    ],
+    "n_det": [
+     2,
+     2
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.2003,
+     0.1335
+    ],
+    "share_detector": true,
+    "syndrome_weight": 2,
+    "rounds": [
+     0,
+     2
+    ],
+    "touches_time_boundary": true,
+    "true_flip": 0,
+    "logit": 0.17209802567958832,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     159,
+     311
+    ],
+    "types": [
+     "multi",
+     "multi"
+    ],
+    "n_det": [
+     4,
+     4
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.0668,
+     0.0668
+    ],
+    "share_detector": true,
+    "syndrome_weight": 6,
+    "rounds": [
+     1
+    ],
+    "touches_time_boundary": false,
+    "true_flip": 0,
+    "logit": 0.21370643377304077,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     241,
+     763
+    ],
+    "types": [
+     "space-time",
+     "multi"
+    ],
+    "n_det": [
+     2,
+     4
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.1335,
+     0.0668
+    ],
+    "share_detector": false,
+    "syndrome_weight": 6,
+    "rounds": [
+     1,
+     2
+    ],
+    "touches_time_boundary": false,
+    "true_flip": 0,
+    "logit": 0.2245091050863266,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     253,
+     432
+    ],
+    "types": [
+     "multi",
+     "multi"
+    ],
+    "n_det": [
+     4,
+     4
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.0668,
+     0.0668
+    ],
+    "share_detector": true,
+    "syndrome_weight": 6,
+    "rounds": [
+     1
+    ],
+    "touches_time_boundary": false,
+    "true_flip": 0,
+    "logit": 0.1385921686887741,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     594,
+     734
+    ],
+    "types": [
+     "multi",
+     "multi"
+    ],
+    "n_det": [
+     4,
+     4
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.0668,
+     0.0668
+    ],
+    "share_detector": true,
+    "syndrome_weight": 6,
+    "rounds": [
+     2
+    ],
+    "touches_time_boundary": false,
+    "true_flip": 0,
+    "logit": 0.2918420433998108,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     667,
+     1161
+    ],
+    "types": [
+     "space-time",
+     "space-time"
+    ],
+    "n_det": [
+     2,
+     2
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.1335,
+     0.1335
+    ],
+    "share_detector": true,
+    "syndrome_weight": 2,
+    "rounds": [
+     2,
+     4
+    ],
+    "touches_time_boundary": false,
+    "true_flip": 0,
+    "logit": 0.031186766922473907,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     679,
+     846
+    ],
+    "types": [
+     "multi",
+     "multi"
+    ],
+    "n_det": [
+     4,
+     4
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.0668,
+     0.0668
+    ],
+    "share_detector": true,
+    "syndrome_weight": 6,
+    "rounds": [
+     2
+    ],
+    "touches_time_boundary": false,
+    "true_flip": 0,
+    "logit": 0.7176734805107117,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     1002,
+     1142
+    ],
+    "types": [
+     "multi",
+     "multi"
+    ],
+    "n_det": [
+     4,
+     4
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.0668,
+     0.0668
+    ],
+    "share_detector": true,
+    "syndrome_weight": 6,
+    "rounds": [
+     3
+    ],
+    "touches_time_boundary": false,
+    "true_flip": 0,
+    "logit": 0.24478010833263397,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     1075,
+     1512
+    ],
+    "types": [
+     "space-time",
+     "multi"
+    ],
+    "n_det": [
+     2,
+     3
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.1335,
+     0.0668
+    ],
+    "share_detector": true,
+    "syndrome_weight": 3,
+    "rounds": [
+     3,
+     4,
+     5
+    ],
+    "touches_time_boundary": true,
+    "true_flip": 0,
+    "logit": 0.4753535985946655,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     1075,
+     1515
+    ],
+    "types": [
+     "space-time",
+     "space-time"
+    ],
+    "n_det": [
+     2,
+     2
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.1335,
+     0.2003
+    ],
+    "share_detector": true,
+    "syndrome_weight": 2,
+    "rounds": [
+     3,
+     5
+    ],
+    "touches_time_boundary": true,
+    "true_flip": 0,
+    "logit": 0.5904769897460938,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     1087,
+     1254
+    ],
+    "types": [
+     "multi",
+     "multi"
+    ],
+    "n_det": [
+     4,
+     4
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.0668,
+     0.0668
+    ],
+    "share_detector": true,
+    "syndrome_weight": 6,
+    "rounds": [
+     3
+    ],
+    "touches_time_boundary": false,
+    "true_flip": 0,
+    "logit": 1.42270827293396,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     1409,
+     1506
+    ],
+    "types": [
+     "multi",
+     "multi"
+    ],
+    "n_det": [
+     4,
+     4
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.0668,
+     0.0668
+    ],
+    "share_detector": true,
+    "syndrome_weight": 6,
+    "rounds": [
+     4
+    ],
+    "touches_time_boundary": false,
+    "true_flip": 0,
+    "logit": 0.37060296535491943,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     1417,
+     1512
+    ],
+    "types": [
+     "multi",
+     "multi"
+    ],
+    "n_det": [
+     3,
+     3
+    ],
+    "flips_L": [
+     1,
+     0
+    ],
+    "prior_over_p": [
+     0.0668,
+     0.0668
+    ],
+    "share_detector": false,
+    "syndrome_weight": 6,
+    "rounds": [
+     4,
+     5
+    ],
+    "touches_time_boundary": true,
+    "true_flip": 1,
+    "logit": -0.05621654540300369,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     1417,
+     1515
+    ],
+    "types": [
+     "multi",
+     "space-time"
+    ],
+    "n_det": [
+     3,
+     2
+    ],
+    "flips_L": [
+     1,
+     0
+    ],
+    "prior_over_p": [
+     0.0668,
+     0.2003
+    ],
+    "share_detector": false,
+    "syndrome_weight": 5,
+    "rounds": [
+     4,
+     5
+    ],
+    "touches_time_boundary": true,
+    "true_flip": 1,
+    "logit": -0.02852470427751541,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     1446,
+     1542
+    ],
+    "types": [
+     "multi",
+     "multi"
+    ],
+    "n_det": [
+     3,
+     3
+    ],
+    "flips_L": [
+     1,
+     0
+    ],
+    "prior_over_p": [
+     0.0668,
+     0.0668
+    ],
+    "share_detector": false,
+    "syndrome_weight": 6,
+    "rounds": [
+     4,
+     5
+    ],
+    "touches_time_boundary": true,
+    "true_flip": 1,
+    "logit": -0.3005627393722534,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     1446,
+     1545
+    ],
+    "types": [
+     "multi",
+     "space-time"
+    ],
+    "n_det": [
+     3,
+     2
+    ],
+    "flips_L": [
+     1,
+     0
+    ],
+    "prior_over_p": [
+     0.0668,
+     0.2003
+    ],
+    "share_detector": false,
+    "syndrome_weight": 5,
+    "rounds": [
+     4,
+     5
+    ],
+    "touches_time_boundary": true,
+    "true_flip": 1,
+    "logit": -0.44910895824432373,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     1472,
+     1580
+    ],
+    "types": [
+     "multi",
+     "multi"
+    ],
+    "n_det": [
+     4,
+     4
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.0668,
+     0.0668
+    ],
+    "share_detector": true,
+    "syndrome_weight": 6,
+    "rounds": [
+     4
+    ],
+    "touches_time_boundary": false,
+    "true_flip": 0,
+    "logit": 0.49910134077072144,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     1472,
+     1586
+    ],
+    "types": [
+     "multi",
+     "multi"
+    ],
+    "n_det": [
+     4,
+     3
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.0668,
+     0.0668
+    ],
+    "share_detector": true,
+    "syndrome_weight": 5,
+    "rounds": [
+     4,
+     5
+    ],
+    "touches_time_boundary": true,
+    "true_flip": 0,
+    "logit": 0.4341161847114563,
+    "mwpm_correct": true
+   }
+  ]
+ },
+ "lange_d5_all_fault_types": {
+  "space-like": 190,
+  "time-like": 96,
+  "boundary": 72,
+  "multi": 1101,
+  "space-time": 218
+ },
+ "lange_d7_pairs": {
+  "summary": {
+   "n": 8,
+   "true_no_flip": 8,
+   "share_detector": 0,
+   "mwpm_correct": 8,
+   "touches_time_boundary": 4,
+   "syndrome_weight": {
+    "6": 2,
+    "7": 1,
+    "8": 5
+   },
+   "type_combos": {
+    "multi + multi": 6,
+    "multi + space-time": 2
+   },
+   "distinct_faults": 14,
+   "max_fault_multiplicity": 2,
+   "abs_logit_median": 0.9402256906032562,
+   "abs_logit_max": 5.913052558898926
+  },
+  "rows": [
+   {
+    "faults": [
+     38,
+     839
+    ],
+    "types": [
+     "multi",
+     "multi"
+    ],
+    "n_det": [
+     3,
+     4
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.2003,
+     0.2003
+    ],
+    "share_detector": false,
+    "syndrome_weight": 7,
+    "rounds": [
+     0,
+     1,
+     2
+    ],
+    "touches_time_boundary": true,
+    "true_flip": 0,
+    "logit": 5.913052558898926,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     39,
+     839
+    ],
+    "types": [
+     "multi",
+     "multi"
+    ],
+    "n_det": [
+     4,
+     4
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.2003,
+     0.2003
+    ],
+    "share_detector": false,
+    "syndrome_weight": 8,
+    "rounds": [
+     0,
+     1,
+     2
+    ],
+    "touches_time_boundary": true,
+    "true_flip": 0,
+    "logit": 1.980047345161438,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     92,
+     1530
+    ],
+    "types": [
+     "multi",
+     "multi"
+    ],
+    "n_det": [
+     4,
+     4
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.0668,
+     0.0668
+    ],
+    "share_detector": false,
+    "syndrome_weight": 8,
+    "rounds": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "touches_time_boundary": true,
+    "true_flip": 0,
+    "logit": 2.5165092945098877,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     897,
+     1038
+    ],
+    "types": [
+     "multi",
+     "space-time"
+    ],
+    "n_det": [
+     4,
+     2
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.1335,
+     0.1335
+    ],
+    "share_detector": false,
+    "syndrome_weight": 6,
+    "rounds": [
+     1,
+     2
+    ],
+    "touches_time_boundary": false,
+    "true_flip": 0,
+    "logit": 1.2824653387069702,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     2728,
+     5508
+    ],
+    "types": [
+     "multi",
+     "space-time"
+    ],
+    "n_det": [
+     4,
+     2
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.1335,
+     0.2003
+    ],
+    "share_detector": false,
+    "syndrome_weight": 6,
+    "rounds": [
+     3,
+     4,
+     6,
+     7
+    ],
+    "touches_time_boundary": true,
+    "true_flip": 0,
+    "logit": 0.4314187169075012,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     3469,
+     4354
+    ],
+    "types": [
+     "multi",
+     "multi"
+    ],
+    "n_det": [
+     4,
+     4
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.6,
+     0.1335
+    ],
+    "share_detector": false,
+    "syndrome_weight": 8,
+    "rounds": [
+     4,
+     5
+    ],
+    "touches_time_boundary": false,
+    "true_flip": 0,
+    "logit": 0.5979860424995422,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     3469,
+     4570
+    ],
+    "types": [
+     "multi",
+     "multi"
+    ],
+    "n_det": [
+     4,
+     4
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.6,
+     0.467
+    ],
+    "share_detector": false,
+    "syndrome_weight": 8,
+    "rounds": [
+     4,
+     5
+    ],
+    "touches_time_boundary": false,
+    "true_flip": 0,
+    "logit": 0.5979750752449036,
+    "mwpm_correct": true
+   },
+   {
+    "faults": [
+     3470,
+     3664
+    ],
+    "types": [
+     "multi",
+     "multi"
+    ],
+    "n_det": [
+     4,
+     4
+    ],
+    "flips_L": [
+     0,
+     0
+    ],
+    "prior_over_p": [
+     0.2003,
+     0.2003
+    ],
+    "share_detector": false,
+    "syndrome_weight": 8,
+    "rounds": [
+     4,
+     5
+    ],
+    "touches_time_boundary": false,
+    "true_flip": 0,
+    "logit": 0.5979741215705872,
+    "mwpm_correct": true
+   }
+  ]
+ },
+ "lange_d7_all_fault_types": {
+  "space-like": 779,
+  "time-like": 432,
+  "boundary": 192,
+  "multi": 3930,
+  "space-time": 690
+ },
+ "lange_d7_triples": {
+  "summary": {
+   "n": 594,
+   "true_no_flip": 430,
+   "share_detector": 344,
+   "mwpm_correct": 594,
+   "touches_time_boundary": 191,
+   "syndrome_weight": {
+    "2": 1,
+    "3": 1,
+    "4": 27,
+    "5": 33,
+    "6": 78,
+    "7": 64,
+    "8": 135,
+    "9": 91,
+    "10": 104,
+    "11": 46,
+    "12": 14
+   },
+   "type_combos": {
+    "multi + multi + multi": 217,
+    "multi + multi + space-time": 154,
+    "multi + multi + space-like": 78,
+    "multi + space-time + space-time": 51,
+    "multi + space-like + space-time": 44,
+    "multi + space-like + space-like": 12,
+    "boundary + multi + multi": 10,
+    "boundary + multi + space-time": 7,
+    "space-time + space-time + space-time": 6,
+    "multi + multi + time-like": 6,
+    "space-like + space-time + space-time": 4,
+    "boundary + multi + space-like": 3,
+    "space-like + space-like + space-time": 2
+   },
+   "distinct_faults": 923,
+   "max_fault_multiplicity": 19,
+   "abs_logit_median": 1.0415939092636108,
+   "abs_logit_max": 16.392446517944336,
+   "mwpm_correct_note": "MWPM must be correct on all (t=3)"
+  }
+ },
+ "nvidia_d5_PyMatching": {
+  "summary": {
+   "n": 588,
+   "true_no_flip": 588,
+   "share_detector": 260,
+   "mwpm_correct": 0,
+   "touches_time_boundary": 0,
+   "syndrome_weight": {
+    "2": 8,
+    "3": 8,
+    "4": 75,
+    "5": 48,
+    "6": 234,
+    "7": 40,
+    "8": 175
+   },
+   "type_combos": {
+    "multi + multi": 395,
+    "multi + two-detector": 174,
+    "two-detector + two-detector": 19
+   },
+   "distinct_faults": 118,
+   "max_fault_multiplicity": 22
+  },
+  "rows": null
+ },
+ "nvidia_d5_Fast": {
+  "summary": {
+   "n": 450,
+   "true_no_flip": 402,
+   "share_detector": 262,
+   "mwpm_correct": 401,
+   "touches_time_boundary": 0,
+   "syndrome_weight": {
+    "2": 45,
+    "3": 37,
+    "4": 126,
+    "5": 68,
+    "6": 105,
+    "7": 36,
+    "8": 33
+   },
+   "type_combos": {
+    "multi + two-detector": 215,
+    "multi + multi": 176,
+    "two-detector + two-detector": 59
+   },
+   "distinct_faults": 300,
+   "max_fault_multiplicity": 17
+  },
+  "rows": null
+ },
+ "nvidia_d5_Accurate": {
+  "summary": {
+   "n": 281,
+   "true_no_flip": 237,
+   "share_detector": 129,
+   "mwpm_correct": 261,
+   "touches_time_boundary": 0,
+   "syndrome_weight": {
+    "2": 17,
+    "3": 15,
+    "4": 62,
+    "5": 47,
+    "6": 71,
+    "7": 48,
+    "8": 21
+   },
+   "type_combos": {
+    "multi + multi": 137,
+    "multi + two-detector": 125,
+    "two-detector + two-detector": 19
+   },
+   "distinct_faults": 192,
+   "max_fault_multiplicity": 12
+  },
+  "rows": null
+ },
+ "nvidia_d5_all_fault_types": {
+  "two-detector": 540,
+  "multi": 1051,
+  "boundary": 96
+ },
+ "nvidia_d7_Fast": {
+  "summary": {
+   "n": 1,
+   "true_no_flip": 0,
+   "share_detector": 0,
+   "mwpm_correct": 1,
+   "touches_time_boundary": 0,
+   "syndrome_weight": {
+    "6": 1
+   },
+   "type_combos": {
+    "multi + multi": 1
+   },
+   "distinct_faults": 2,
+   "max_fault_multiplicity": 1
+  },
+  "rows": [
+   {
+    "faults": [
+     136,
+     818
+    ],
+    "types": [
+     "multi",
+     "multi"
+    ],
+    "n_det": [
+     3,
+     3
+    ],
+    "flips_L": [
+     0,
+     1
+    ],
+    "prior_over_p": [
+     0.0667,
+     0.0667
+    ],
+    "share_detector": false,
+    "syndrome_weight": 6,
+    "rounds": [],
+    "touches_time_boundary": false,
+    "true_flip": 1,
+    "logit": null,
+    "mwpm_correct": true
+   }
+  ]
+ },
+ "nvidia_d7_all_fault_types": {
+  "two-detector": 1765,
+  "multi": 3736,
+  "boundary": 200
+ }
+}
