@@ -128,3 +128,52 @@ class LangeDecoder:
 
     def decode_numpy(self, det: np.ndarray) -> np.ndarray:
         return self.logits_numpy(det) > 0
+
+
+def knn_graph_batched(pos, k, batch):
+    """Same graph as knn_graph, computed for all graphs at once on a padded (B, M, M) distance tensor.
+    Used only for throughput; experiments/31_* check that predictions agree with knn_graph."""
+    order = torch.argsort(batch, stable=True)
+    pos, batch = pos[order], batch[order]
+    counts = torch.bincount(batch)
+    B, M = len(counts), int(counts.max())
+    start = torch.cumsum(counts, 0) - counts
+    local = torch.arange(len(batch), device=pos.device) - start[batch]
+    P = torch.full((B, M, pos.shape[1]), 0.0, device=pos.device, dtype=pos.dtype)
+    P[batch, local] = pos
+    D = torch.cdist(P, P)
+    valid = torch.zeros(B, M, dtype=torch.bool, device=pos.device)
+    valid[batch, local] = True
+    D.masked_fill_(~valid[:, None, :], float("inf"))
+    D.masked_fill_(torch.eye(M, dtype=torch.bool, device=pos.device)[None], float("inf"))
+    kk = min(k, M - 1)
+    if kk <= 0:
+        return torch.zeros(2, 0, dtype=torch.long, device=pos.device)
+    val, nb = torch.topk(D, kk, dim=2, largest=False)        # (B, M, kk)
+    keep = torch.isfinite(val) & valid[:, :, None]
+    g = start[:, None, None].expand_as(nb)
+    src = (g + nb)[keep]
+    dst = (g + torch.arange(M, device=pos.device)[None, :, None].expand_as(nb))[keep]
+    return torch.stack([order[src], order[dst]])
+
+
+class FastLangeDecoder(LangeDecoder):
+    """LangeDecoder with the batched k-NN graph (same model and features)."""
+
+    def _graphs(self, det):
+        s = self._syndrome_3D(det).astype(np.float32)
+        inds = np.nonzero(s)
+        defects = s[inds]
+        inds = np.transpose(np.array(inds))
+        xd, zd = defects == 1, defects == 3
+        nf = np.zeros((defects.shape[0], 6), dtype=np.float32)
+        nf[xd, 0] = 1
+        nf[xd, 2:] = inds[xd, ...]
+        nf[zd, 1] = 1
+        nf[zd, 2:] = inds[zd, ...]
+        x = torch.tensor(nf[:, [0, 1, 3, 4, 5]]).to(self.device)
+        b = torch.tensor(nf[:, 2]).long().to(self.device)
+        pos = x[:, 2:]
+        ei = knn_graph_batched(pos, self.k, b)
+        dist = torch.sqrt(((pos[ei[0]] - pos[ei[1]]) ** 2).sum(1, keepdim=True))
+        return x, ei, b, 1 / dist ** self.power
