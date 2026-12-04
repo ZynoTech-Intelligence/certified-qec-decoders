@@ -44,6 +44,7 @@ ap.add_argument("--std_b", type=int, default=1000)
 ap.add_argument("--hard_b", type=int, default=100)
 ap.add_argument("--lam", type=float, default=1.0)
 ap.add_argument("--lr", type=float, default=1e-5)
+ap.add_argument("--max_hours", type=float, default=8.0)
 a = ap.parse_args()
 D = 5
 TRAIN_P = [1e-3, 2e-3, 3e-3, 4e-3, 5e-3]
@@ -76,7 +77,7 @@ Ht, Lt = fm.H.T.astype(np.uint8), fm.L.T.astype(np.uint8)
 samplers = {p: surface_code_circuit(D, p).compile_detector_sampler(seed=1000 + i) for i, p in enumerate(TRAIN_P)}
 opt = torch.optim.Adam(net.model.parameters(), lr=a.lr)
 log = json.load(open(LOG)) if LOG.exists() else {"args": vars(a), "rounds": [], "hard_sets": []}
-state = {"round": 0, "step": 0}
+state = {"round": 0, "step": 0, "train_sec": 0.0}
 if CK.exists():
     ck = torch.load(CK, map_location=dev, weights_only=False)
     net.model.load_state_dict(ck["model"]); opt.load_state_dict(ck["opt"]); state = ck["state"]
@@ -136,7 +137,8 @@ def eval_ler(model_dec, tag):
 
 
 t_last = time.time()
-while state["round"] < a.rounds:
+while state["round"] < a.rounds and state.get("train_sec", 0) < a.max_hours * 3600:
+    t_round = time.time()
     net.model.train()
     while state["step"] < a.steps:
         dets, ys = [], []
@@ -158,12 +160,14 @@ while state["round"] < a.rounds:
         tot = loss + a.lam * loss_h
         opt.zero_grad(); tot.backward(); opt.step()
         state["step"] += 1
-        if state["step"] % 200 == 0:
+        if state["step"] % 500 == 0:
             print(f"[{time.strftime('%H:%M:%S')}] round {state['round']} step {state['step']} loss {loss.item():.4f} "
                   f"hard {loss_h.item():.4f}", flush=True)
         if time.time() - t_last > 180:
+            state["train_sec"] = state.get("train_sec", 0) + time.time() - t_round; t_round = time.time()
             save_ckpt({"model": net.model.state_dict(), "opt": opt.state_dict(), "state": state})
             t_last = time.time()
+    state["train_sec"] = state.get("train_sec", 0) + time.time() - t_round
     # ---- end of round: certify, attack, grow hard set ----
     net.model.eval()
     cert = certify()

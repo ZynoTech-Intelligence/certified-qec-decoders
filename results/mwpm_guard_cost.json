@@ -1,0 +1,42 @@
+{
+ "time_d5": {
+  "median_us": 16.21549972696812,
+  "p99_us": 83.37200967616822
+ },
+ "d5_p0.001": {
+  "shots": 500000,
+  "gnn": 37,
+  "table_guard": 37,
+  "match_guard": 37,
+  "match_fired": 472184,
+  "match_vs_table_disagree": 0
+ },
+ "d5_p0.002": {
+  "shots": 500000,
+  "gnn": 271,
+  "table_guard": 271,
+  "match_guard": 271,
+  "match_fired": 379565,
+  "match_vs_table_disagree": 0
+ },
+ "time_d7": {
+  "median_us": 33.71300044818781,
+  "p99_us": 238.0886100672797
+ },
+ "d7_p0.001": {
+  "shots": 500000,
+  "gnn": 3,
+  "table_guard": 3,
+  "match_guard": 3,
+  "match_fired": 386669,
+  "match_vs_table_disagree": 0
+ },
+ "d7_p0.002": {
+  "shots": 500000,
+  "gnn": 80,
+  "table_guard": 80,
+  "match_guard": 80,
+  "match_fired": 144785,
+  "match_vs_table_disagree": 0
+ }
+}
