@@ -1,0 +1,19 @@
+d=5 p=1e-05: MWPM 1.288e-10 [1.08e-10,1.54e-10] GNN 8.422e-11 [7.08e-11,1.02e-10] guard 5.813e-11 [4.47e-11,7.55e-11] GNN/MWPM 0.654 G/MWPM 0.451 w>=10 part of MWPM 0.00% rest 1.9e-37
+d=5 p=3e-05: MWPM 3.481e-09 [2.92e-09,4.15e-09] GNN 1.805e-09 [1.45e-09,2.27e-09] guard 1.574e-09 [1.22e-09,2.04e-09] GNN/MWPM 0.519 G/MWPM 0.452 w>=10 part of MWPM 0.00% rest 2.9e-31
+d=5 p=1e-04: MWPM 1.293e-07 [1.09e-07,1.53e-07] GNN 6.133e-08 [4.84e-08,7.81e-08] guard 5.891e-08 [4.59e-08,7.57e-08] GNN/MWPM 0.474 G/MWPM 0.456 w>=10 part of MWPM 0.00% rest 1.7e-24
+d=5 p=2e-04: MWPM 1.038e-06 [8.83e-07,1.22e-06] GNN 4.867e-07 [3.87e-07,6.15e-07] guard 4.779e-07 [3.78e-07,6.06e-07] GNN/MWPM 0.469 G/MWPM 0.461 w>=10 part of MWPM 0.00% rest 1.3e-20
+d=5 p=3e-04: MWPM 3.510e-06 [3.01e-06,4.10e-06] GNN 1.652e-06 [1.33e-06,2.07e-06] guard 1.634e-06 [1.31e-06,2.05e-06] GNN/MWPM 0.471 G/MWPM 0.465 w>=10 part of MWPM 0.00% rest 2.4e-18
+d=5 p=5e-04: MWPM 1.630e-05 [1.41e-05,1.88e-05] GNN 7.781e-06 [6.37e-06,9.56e-06] guard 7.738e-06 [6.33e-06,9.52e-06] GNN/MWPM 0.477 G/MWPM 0.475 w>=10 part of MWPM 0.00% rest 1.6e-15
+d=5 p=1e-03: MWPM 1.300e-04 [1.16e-04,1.46e-04] GNN 6.488e-05 [5.53e-05,7.66e-05] guard 6.477e-05 [5.52e-05,7.65e-05] GNN/MWPM 0.499 G/MWPM 0.498 w>=10 part of MWPM 0.00% rest 8.6e-12
+d=5 p=2e-03: MWPM 1.012e-03 [9.32e-04,1.10e-03] GNN 5.495e-04 [4.94e-04,6.15e-04] guard 5.493e-04 [4.93e-04,6.15e-04] GNN/MWPM 0.543 G/MWPM 0.543 w>=10 part of MWPM 0.13% rest 3.2e-08
+d=7 p=1e-05: MWPM 2.449e-13 [1.76e-13,3.41e-13] GNN 5.184e-11 [5.18e-11,1.42e-10] guard 1.079e-13 [6.56e-14,1.78e-13] GNN/MWPM 212 G/MWPM 0.441 w>=10 part of MWPM 0.00% rest 2.1e-54
+d=7 p=3e-05: MWPM 1.951e-11 [1.41e-11,2.71e-11] GNN 4.521e-10 [4.49e-10,2.77e-09] guard 8.580e-12 [5.25e-12,1.40e-11] GNN/MWPM 23.2 G/MWPM 0.44 w>=10 part of MWPM 0.00% rest 2.1e-44
+d=7 p=1e-04: MWPM 2.290e-09 [1.68e-09,3.13e-09] GNN 5.158e-09 [4.79e-09,7.79e-08] guard 9.995e-10 [6.28e-10,1.60e-09] GNN/MWPM 2.25 G/MWPM 0.436 w>=10 part of MWPM 0.00% rest 1.7e-33
+d=7 p=2e-04: MWPM 3.465e-08 [2.61e-08,4.62e-08] GNN 2.804e-08 [2.28e-08,4.89e-07] guard 1.499e-08 [9.78e-09,2.33e-08] GNN/MWPM 0.809 G/MWPM 0.433 w>=10 part of MWPM 0.00% rest 2.9e-27
+d=7 p=3e-04: MWPM 1.686e-07 [1.30e-07,2.20e-07] GNN 9.557e-08 [7.20e-08,1.33e-06] guard 7.254e-08 [4.89e-08,1.09e-07] GNN/MWPM 0.567 G/MWPM 0.43 w>=10 part of MWPM 0.01% rest 1.1e-23
+d=7 p=5e-04: MWPM 1.244e-06 [9.92e-07,1.57e-06] GNN 5.734e-07 [4.18e-07,4.22e-06] guard 5.341e-07 [3.79e-07,7.67e-07] GNN/MWPM 0.461 G/MWPM 0.429 w>=10 part of MWPM 0.14% rest 3.3e-19
+d=7 p=1e-03: MWPM 1.927e-05 [1.58e-05,2.36e-05] GNN 8.520e-06 [6.37e-06,1.97e-05] guard 8.474e-06 [6.32e-06,1.15e-05] GNN/MWPM 0.442 G/MWPM 0.44 w>=10 part of MWPM 3.30% rest 2.2e-13
+d=7 p=2e-03: MWPM 2.925e-04 [2.49e-04,3.45e-04] GNN 1.422e-04 [1.14e-04,1.86e-04] guard 1.422e-04 [1.14e-04,1.80e-04] GNN/MWPM 0.486 G/MWPM 0.486 w>=10 part of MWPM 33.61% rest 4.6e-08
+d=5 crossover: {'point': 3.7114539063334017e-06, 'gnn_lo_vs_mwpm_hi': 2.4084991301565303e-06, 'gnn_hi_vs_mwpm_lo': 8.062891389976455e-06, 'pair_term_equals_rest': 4.5133836811020855e-06}
+d=7 crossover: {'point': 0.0001681771614890649, 'gnn_lo_vs_mwpm_hi': 0.00012654107603665785, 'gnn_hi_vs_mwpm_lo': 0.0011888252725853836, 'pair_term_equals_rest': 0.0001884725559519219}
+wrote ler_table.tex

@@ -1,0 +1,3 @@
+d=3 N=219 t=1
+GNN : w=1: 3/219 fail  =>  d_eff = 1
+G2  : w=1: 0/219 fail  =>  d_eff > 1 (no failures found)

@@ -1,0 +1,22 @@
+/home/kazimahathir73/Documents/quantum-research/papers/01-neural-decoder-robustness/code/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+d5_p0.001 {'d': 5, 'p': 0.001, 'shots': 100000, 'net_fail': 7, 'guard_fail': 8, 'changed': 1, 'changed_fixed': 0, 'changed_broke': 1, 'guard_answered': 94719}
+d5_p0.001 {'d': 5, 'p': 0.001, 'shots': 200000, 'net_fail': 15, 'guard_fail': 16, 'changed': 1, 'changed_fixed': 0, 'changed_broke': 1, 'guard_answered': 189374}
+d5_p0.001 {'d': 5, 'p': 0.001, 'shots': 300000, 'net_fail': 21, 'guard_fail': 22, 'changed': 1, 'changed_fixed': 0, 'changed_broke': 1, 'guard_answered': 283992}
+d5_p0.001 {'d': 5, 'p': 0.001, 'shots': 400000, 'net_fail': 29, 'guard_fail': 30, 'changed': 1, 'changed_fixed': 0, 'changed_broke': 1, 'guard_answered': 378738}
+d5_p0.001 {'d': 5, 'p': 0.001, 'shots': 500000, 'net_fail': 39, 'guard_fail': 40, 'changed': 1, 'changed_fixed': 0, 'changed_broke': 1, 'guard_answered': 473368}
+d5_p0.002 {'d': 5, 'p': 0.002, 'shots': 100000, 'net_fail': 76, 'guard_fail': 76, 'changed': 0, 'changed_fixed': 0, 'changed_broke': 0, 'guard_answered': 76444}
+d5_p0.002 {'d': 5, 'p': 0.002, 'shots': 200000, 'net_fail': 139, 'guard_fail': 139, 'changed': 0, 'changed_fixed': 0, 'changed_broke': 0, 'guard_answered': 153020}
+d5_p0.002 {'d': 5, 'p': 0.002, 'shots': 300000, 'net_fail': 198, 'guard_fail': 198, 'changed': 0, 'changed_fixed': 0, 'changed_broke': 0, 'guard_answered': 229257}
+d5_p0.002 {'d': 5, 'p': 0.002, 'shots': 400000, 'net_fail': 253, 'guard_fail': 253, 'changed': 0, 'changed_fixed': 0, 'changed_broke': 0, 'guard_answered': 305608}
+d5_p0.002 {'d': 5, 'p': 0.002, 'shots': 500000, 'net_fail': 306, 'guard_fail': 306, 'changed': 0, 'changed_fixed': 0, 'changed_broke': 0, 'guard_answered': 382149}
+d5_p0.004 {'d': 5, 'p': 0.004, 'shots': 100000, 'net_fail': 430, 'guard_fail': 430, 'changed': 0, 'changed_fixed': 0, 'changed_broke': 0, 'guard_answered': 34853}
+d5_p0.004 {'d': 5, 'p': 0.004, 'shots': 200000, 'net_fail': 906, 'guard_fail': 906, 'changed': 0, 'changed_fixed': 0, 'changed_broke': 0, 'guard_answered': 69683}
+d5_p0.004 {'d': 5, 'p': 0.004, 'shots': 300000, 'net_fail': 1366, 'guard_fail': 1366, 'changed': 0, 'changed_fixed': 0, 'changed_broke': 0, 'guard_answered': 104433}
+d5_p0.004 {'d': 5, 'p': 0.004, 'shots': 400000, 'net_fail': 1867, 'guard_fail': 1867, 'changed': 0, 'changed_fixed': 0, 'changed_broke': 0, 'guard_answered': 139427}
+d5_p0.004 {'d': 5, 'p': 0.004, 'shots': 500000, 'net_fail': 2360, 'guard_fail': 2360, 'changed': 0, 'changed_fixed': 0, 'changed_broke': 0, 'guard_answered': 174288}
+d7_p0.002 {'d': 7, 'p': 0.002, 'shots': 100000, 'net_fail': 15, 'guard_fail': 15, 'changed': 0, 'changed_fixed': 0, 'changed_broke': 0, 'guard_answered': 29418}
+d7_p0.002 {'d': 7, 'p': 0.002, 'shots': 200000, 'net_fail': 31, 'guard_fail': 31, 'changed': 0, 'changed_fixed': 0, 'changed_broke': 0, 'guard_answered': 58822}
+d7_p0.003 {'d': 7, 'p': 0.003, 'shots': 100000, 'net_fail': 77, 'guard_fail': 77, 'changed': 0, 'changed_fixed': 0, 'changed_broke': 0, 'guard_answered': 6968}
+d7_p0.003 {'d': 7, 'p': 0.003, 'shots': 200000, 'net_fail': 145, 'guard_fail': 145, 'changed': 0, 'changed_fixed': 0, 'changed_broke': 0, 'guard_answered': 13951}
+CHAIN2 DONE

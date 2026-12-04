@@ -61,7 +61,7 @@ ax.set_yticks(y); ax.set_yticklabels(CLAB)
 ax.tick_params(axis="y", length=0)
 ax.set_xlabel("share of faults (%)"); ax.set_xlim(0, 62)
 ax.grid(axis="y", visible=False)
-ax.legend(loc="lower left", bbox_to_anchor=(-0.02, 1.0), ncol=2, fontsize=6.6, handlelength=1.0, handleheight=0.8,
+ax.legend(loc="lower left", bbox_to_anchor=(-0.02, 1.0), ncol=2, fontsize=7.2, handlelength=1.0, handleheight=0.8,
           columnspacing=0.8, borderaxespad=0.1)
 
 # (b) pair structure
@@ -76,7 +76,7 @@ for k, (d, col) in enumerate([(5, DEC["Lange"]), (7, "#9C4A1C")]):
         ax.text(vv + 0.4, yv, str(vv), va="center", fontsize=7, color=INK)
 ax.set_yticks(yy); ax.set_yticklabels([r[0] for r in rows]); ax.tick_params(axis="y", length=0)
 ax.set_xlim(0, 31); ax.set_xlabel("failing pairs"); ax.grid(axis="y", visible=False)
-ax.legend(loc="lower left", bbox_to_anchor=(-0.02, 1.0), ncol=1, fontsize=6.6, handlelength=1.0, borderaxespad=0.1)
+ax.legend(loc="lower left", bbox_to_anchor=(-0.02, 1.0), ncol=1, fontsize=7.2, handlelength=1.0, borderaxespad=0.1)
 ax.set_ylim(0.2, 3.8)
 
 # (c) network confidence on its wrong answers
@@ -90,13 +90,13 @@ for k, d in enumerate((5, 7)):
             ax.plot(k + rng.uniform(-0.17, 0.17, sel.sum()), I["logit"][sel], mk, ls="none", ms=4,
                     mfc=DEC["Lange"] if d == 5 else "#9C4A1C", mec="white", mew=0.4, alpha=0.95, zorder=3)
 ax.axhline(0, color=INK, lw=0.7)
-ax.text(1.48, -0.1, "threshold", ha="right", va="top", fontsize=6.6, color=MUTED)
+ax.text(1.48, -0.1, "threshold", ha="right", va="top", fontsize=7.2, color=MUTED)
 ax.set_xticks([0, 1]); ax.set_xticklabels(["d = 5", "d = 7"]); ax.set_xlim(-0.5, 1.5)
 ax.tick_params(axis="x", length=0); ax.grid(axis="x", visible=False)
 ax.set_ylabel("network logit (> 0 means flip)")
 ax.legend(handles=[Line2D([], [], ls="none", marker="o", ms=4, mfc="#777", mec="white", label="true answer 0"),
                    Line2D([], [], ls="none", marker="s", ms=4, mfc="#777", mec="white", label="true answer 1")],
-          loc="lower left", bbox_to_anchor=(-0.02, 1.0), fontsize=6.6, handletextpad=0.2, borderaxespad=0.1)
+          loc="lower left", bbox_to_anchor=(-0.02, 1.0), fontsize=7.2, handletextpad=0.2, borderaxespad=0.1)
 for a_, l, x in zip(axs, "abc", (-0.55, -0.62, -0.32)):
     a_.text(x, 1.0, f"({l})", transform=a_.transAxes, fontsize=9, fontweight="bold", va="bottom", ha="left")
 save(fig, "fig7_failure_anatomy")

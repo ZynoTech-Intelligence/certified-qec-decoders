@@ -1,0 +1,21 @@
+{
+ "d": 7,
+ "sets_per_size": 100000,
+ "seed": 0,
+ "net": "always the opposite of the true flip",
+ "w1": {
+  "guard_lookup_missed": 0,
+  "wrong": 0,
+  "true_flip_1": 5761
+ },
+ "w2": {
+  "guard_lookup_missed": 0,
+  "wrong": 0,
+  "true_flip_1": 10734
+ },
+ "w3": {
+  "guard_lookup_missed": 0,
+  "wrong": 0,
+  "true_flip_1": 14956
+ }
+}

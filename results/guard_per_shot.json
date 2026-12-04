@@ -1,0 +1,57 @@
+{
+ "d5_p0.001": {
+  "d": 5,
+  "p": 0.001,
+  "shots": 500000,
+  "net_fail": 39,
+  "guard_fail": 40,
+  "changed": 1,
+  "changed_fixed": 0,
+  "changed_broke": 1,
+  "guard_answered": 473368
+ },
+ "d5_p0.002": {
+  "d": 5,
+  "p": 0.002,
+  "shots": 500000,
+  "net_fail": 306,
+  "guard_fail": 306,
+  "changed": 0,
+  "changed_fixed": 0,
+  "changed_broke": 0,
+  "guard_answered": 382149
+ },
+ "d5_p0.004": {
+  "d": 5,
+  "p": 0.004,
+  "shots": 500000,
+  "net_fail": 2360,
+  "guard_fail": 2360,
+  "changed": 0,
+  "changed_fixed": 0,
+  "changed_broke": 0,
+  "guard_answered": 174288
+ },
+ "d7_p0.002": {
+  "d": 7,
+  "p": 0.002,
+  "shots": 200000,
+  "net_fail": 31,
+  "guard_fail": 31,
+  "changed": 0,
+  "changed_fixed": 0,
+  "changed_broke": 0,
+  "guard_answered": 58822
+ },
+ "d7_p0.003": {
+  "d": 7,
+  "p": 0.003,
+  "shots": 200000,
+  "net_fail": 145,
+  "guard_fail": 145,
+  "changed": 0,
+  "changed_fixed": 0,
+  "changed_broke": 0,
+  "guard_answered": 13951
+ }
+}

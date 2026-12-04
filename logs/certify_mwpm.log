@@ -1,0 +1,8 @@
+d=3 N=219 t=1 patterns=24,090 time=0.0s
+  w=1: 0/219 fail; w=2: 3483/23871 fail  =>  d_eff = 2
+d=5 N=1677 t=2 patterns=1,407,003 time=2.2s
+  w=1: 0/1677 fail; w=2: 0/1405326 fail  =>  d_eff > 2 (no failures found)
+
+real	0m2.877s
+user	0m3.063s
+sys	0m0.483s

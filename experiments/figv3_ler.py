@@ -33,10 +33,17 @@ for ax, d, letter in zip(axs, ("5", "7"), "ab"):
         y = np.array([r[k] for r in rows])
         ax.fill_between(p, [r[k + "_lo"] for r in rows], [r[k + "_hi"] for r in rows], color=DEC[ck], alpha=0.16, lw=0)
         ax.loglog(p, y, ls, color=DEC[ck], marker=mk, ms=3.6, mec="white", mew=0.5, label=lab, zorder=3)
-    xs = crossings(p, np.array([r["GNN"] for r in rows]), np.array([r["MWPM"] for r in rows]))
-    for xc, yc in xs:
+    # direct-sampling anchors (floor_lange_d*.json): plain GNN and MWPM counted on shots
+    fl = [r for r in json.load(open(ROOT / f"results/floor_lange_d{d}.json"))["rows"] if r["p"] <= 2e-3]
+    for key, ck in (("mwpm", "MWPM"), ("gnn", "Lange")):
+        ax.plot([r["p"] for r in fl], [r[key] for r in fl], "D", ms=3.4, mfc="white", mec=DEC[ck], mew=0.9, zorder=6,
+                label="direct sampling" if key == "mwpm" and d == "5" else None)
+    xc = cur[d].get("crossover", {}).get("point") if d == "7" else None
+    if xc:
+        fr = cur[d]["fine"]
+        yc = float(np.exp(np.interp(np.log(xc), np.log([r["p"] for r in fr]), np.log([r["MWPM"] for r in fr]))))
         ax.plot(xc, yc, "o", ms=7, mfc="none", mec=INK, mew=0.9, zorder=5)
-        ax.annotate(f"crossover\np = {xc*1e4:.1f}$\\times10^{{-4}}$", (xc, yc), xytext=(3.2e-4, 3e-11),
+        ax.annotate(f"crossover\np $\\geq$ {xc*1e4:.1f}$\\times10^{{-4}}$", (xc, yc), xytext=(3.2e-4, 3e-11),
                     fontsize=7.5, ha="left", va="center",
                     arrowprops=dict(arrowstyle="-", color=INK, lw=0.6, shrinkB=4))
     ax.set_title(f"d = {d}", pad=3)
@@ -49,4 +56,4 @@ axs[0].set_ylabel("logical error rate per shot")
 axs[0].legend(loc="upper left", handlelength=2.0, borderaxespad=0.3)
 save(fig, "fig3_ler")
 for d in ("5", "7"):
-    rows = cur[d]["rows"]; print(d, crossings(np.array([r["p"] for r in rows]), np.array([r["GNN"] for r in rows]), np.array([r["MWPM"] for r in rows])))
+    print(d, cur[d].get("crossover"))

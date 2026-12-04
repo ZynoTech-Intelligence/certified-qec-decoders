@@ -1,0 +1,4 @@
+table 14,650,302 keys in 11s
+w=1: lookup missed 0/100000 (network answered), wrong 0/100000, sets with true flip 1: 5761
+w=2: lookup missed 0/100000 (network answered), wrong 0/100000, sets with true flip 1: 10734
+w=3: lookup missed 0/100000 (network answered), wrong 0/100000, sets with true flip 1: 14956

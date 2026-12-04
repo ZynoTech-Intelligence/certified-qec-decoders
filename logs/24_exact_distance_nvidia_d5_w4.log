@@ -1,0 +1,5 @@
+nvidia d=5: N=1687, detectors=120, faults per detector max 88 mean 41.2, faults with L=1: 147, empty-syndrome faults: 0
+  T2: 0/1687 rows, 2,958 keys, 0s
+  T2: 1000/1687 rows, 868,579 keys, 1s
+T2 built: 1,023,679 keys in 0.8 s; collision (logical of size <= 4): None
+PROVEN: no undetectable logical error of size <= 4 (0.8 s, 147 nodes, 7,729 lookups)

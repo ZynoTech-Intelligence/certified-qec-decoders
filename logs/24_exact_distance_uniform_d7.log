@@ -1,0 +1,10 @@
+uniform d=7: N=6023, detectors=336, faults per detector max 89 mean 54.8, faults with L=1: 340, empty-syndrome faults: 0
+  T2: 0/6023 rows, 10,940 keys, 0s
+  T2: 1000/6023 rows, 4,517,443 keys, 4s
+  T2: 2000/6023 rows, 8,170,927 keys, 7s
+  T2: 3000/6023 rows, 11,014,990 keys, 9s
+  T2: 4000/6023 rows, 13,055,203 keys, 12s
+  T2: 5000/6023 rows, 14,246,966 keys, 13s
+  T2: 6000/6023 rows, 14,650,112 keys, 13s
+T2 built: 14,650,302 keys in 13.2 s; collision (logical of size <= 4): None
+PROVEN: no undetectable logical error of size <= 6 (78.4 s, 1,061,936 nodes, 67,472,852 lookups)

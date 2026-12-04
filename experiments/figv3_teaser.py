@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.patches import Patch, Rectangle
 
-from figv3_style import DEC, GRID, INK, MUTED, ROOT, WIDE, save
+from figv3_style import DEC, GRID, INK, MUTED, ROOT, HALF, save
 
 R = ROOT / "results"
 lan5, lan7 = json.load(open(R / "cert_lange_d5.json")), json.load(open(R / "cert_lange_d7.json"))
@@ -18,13 +18,13 @@ data = [
      lan5["guarded"]["failures"]["2"], lan7["guarded"]["failures"]["2"]),
     ("NVIDIA\nFast", "Fast", nv5["Fast"], nv7["Fast"], nv5["Fast+guard"], None),
     ("NVIDIA\nAccurate", "Accurate", nv5["Accurate"], nv7["Accurate"], nv5["Accurate+guard"], None),
-    ("PyMatching\n(NVIDIA noise)", "MWPM", nv5["PyMatching"], nv7["PyMatching"], nv5["PyMatching+guard"], None),
+    ("PyMatch.\n(NVIDIA)", "MWPM", nv5["PyMatching"], nv7["PyMatching"], nv5["PyMatching+guard"], None),
 ]
 assert all(r[4] == 0 for r in data) and data[0][5] == 0
 
-fig = plt.figure(figsize=(WIDE, 2.55))
-ax = fig.add_axes([0.13, 0.30, 0.86, 0.66])
-ag = fig.add_axes([0.13, 0.17, 0.86, 0.075], sharex=ax)
+fig = plt.figure(figsize=(HALF, 2.85))
+ax = fig.add_axes([0.17, 0.36, 0.82, 0.61])
+ag = fig.add_axes([0.17, 0.235, 0.82, 0.07], sharex=ax)
 x = np.arange(len(data)); w = 0.34
 for i, (lab, k, a, b, ga, gb) in enumerate(data):
     for dx, v, light in [(-w / 2 - 0.01, a, False), (w / 2 + 0.01, b, True)]:
@@ -51,6 +51,6 @@ ag.set_ylabel("+ guard", rotation=0, ha="right", va="center", fontsize=7.5, colo
 ag.set_xticks(x); ag.set_xticklabels([r[0] for r in data], fontsize=7.5)
 ag.tick_params(axis="x", length=0, pad=5)
 ag.set_xlim(-0.55, len(data) - 0.45)
-fig.text(0.99, 0.005, "$^{\\dagger}$guaranteed by the guard theorem; all other counts by enumeration",
-         ha="right", va="bottom", fontsize=6.5, color=MUTED)
+fig.text(0.99, 0.005, "$^{\\dagger}$by Prop. 3 (circuit distance 7 checked exactly);\nall other counts by enumeration",
+         ha="right", va="bottom", fontsize=7, color=MUTED)
 save(fig, "fig2_teaser")

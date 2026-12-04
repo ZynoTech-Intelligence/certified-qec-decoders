@@ -1,0 +1,13 @@
+/home/kazimahathir73/Documents/quantum-research/papers/01-neural-decoder-robustness/code/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+w=10: MWPM f=2.49e-03  GNN f=1.25e-03  GNN+guard f=1.25e-03
+w=11: MWPM f=3.80e-03  GNN f=2.06e-03  GNN+guard f=2.06e-03
+w=12: MWPM f=6.46e-03  GNN f=3.75e-03  GNN+guard f=3.75e-03
+w=13: MWPM f=8.41e-03  GNN f=5.48e-03  GNN+guard f=5.48e-03
+w=14: MWPM f=1.20e-02  GNN f=7.65e-03  GNN+guard f=7.65e-03
+w=15: MWPM f=1.61e-02  GNN f=1.12e-02  GNN+guard f=1.12e-02
+w=16: MWPM f=2.09e-02  GNN f=1.57e-02  GNN+guard f=1.57e-02
+w=17: MWPM f=2.53e-02  GNN f=2.02e-02  GNN+guard f=2.02e-02
+w=18: MWPM f=3.24e-02  GNN f=2.64e-02  GNN+guard f=2.64e-02
+w=19: MWPM f=3.98e-02  GNN f=3.44e-02  GNN+guard f=3.44e-02
+w=20: MWPM f=4.93e-02  GNN f=4.38e-02  GNN+guard f=4.38e-02
