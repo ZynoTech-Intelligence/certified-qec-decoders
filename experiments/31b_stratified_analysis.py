@@ -2,7 +2,7 @@
 
 LER(p) = sum_w P(W=w;p) f_w(p). P exact (Poisson-binomial). w<=2 exact; w=3..10 sampled (weighted means;
 weights are 1 within 1e-3, Wilson intervals use the Kish effective size). GNN w=3: the point and lower end
-are at least the exact contribution of the 594 known failing triples. Upper ends add P(W>10) as certain
+are at least the exact contribution of the 1,132 known failing triples. Upper ends add P(W>10) as certain
 failure. Ratio intervals: parametric bootstrap over the joint (GNN, MWPM) outcome counts of each stratum
 (4,000 draws). Output results/stratified_d7_summary.json and draft/shared/stratified_table.tex.
 """
@@ -31,7 +31,7 @@ def wilson(k, n, z=1.96):
 
 src = ROOT / "results/stratified_d7.json"
 st = json.load(open(src if src.exists() else ROOT / "results/stratified_d7_ckpt.json"))
-trip = np.array(json.load(open(ROOT / "results/triples_lange_d7.json")))
+trip = np.array(json.load(open(ROOT / "results/triples_lange_d7_all.json")))
 old = json.load(open(ROOT / "results/ler_curves_final.json"))["7"]
 rng = np.random.default_rng(0)
 out = {"complete": src.exists(), "rows": []}

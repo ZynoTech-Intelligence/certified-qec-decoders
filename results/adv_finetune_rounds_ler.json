@@ -1,0 +1,78 @@
+{
+ "0.001": {
+  "shots": 2000000,
+  "orig_fail": 117,
+  "round3": {
+   "fail": 112,
+   "orig_only": 15,
+   "ft_only": 10
+  },
+  "round5": {
+   "fail": 109,
+   "orig_only": 18,
+   "ft_only": 10
+  },
+  "round7": {
+   "fail": 119,
+   "orig_only": 12,
+   "ft_only": 14
+  }
+ },
+ "0.002": {
+  "shots": 1000000,
+  "orig_fail": 536,
+  "round3": {
+   "fail": 549,
+   "orig_only": 48,
+   "ft_only": 61
+  },
+  "round5": {
+   "fail": 544,
+   "orig_only": 51,
+   "ft_only": 59
+  },
+  "round7": {
+   "fail": 539,
+   "orig_only": 53,
+   "ft_only": 56
+  }
+ },
+ "0.003": {
+  "shots": 1000000,
+  "orig_fail": 1948,
+  "round3": {
+   "fail": 1936,
+   "orig_only": 229,
+   "ft_only": 217
+  },
+  "round5": {
+   "fail": 1921,
+   "orig_only": 247,
+   "ft_only": 220
+  },
+  "round7": {
+   "fail": 1918,
+   "orig_only": 225,
+   "ft_only": 195
+  }
+ },
+ "0.004": {
+  "shots": 1000000,
+  "orig_fail": 4742,
+  "round3": {
+   "fail": 4723,
+   "orig_only": 537,
+   "ft_only": 518
+  },
+  "round5": {
+   "fail": 4736,
+   "orig_only": 574,
+   "ft_only": 568
+  },
+  "round7": {
+   "fail": 4707,
+   "orig_only": 524,
+   "ft_only": 489
+  }
+ }
+}
