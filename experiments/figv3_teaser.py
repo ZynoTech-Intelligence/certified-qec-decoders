@@ -51,6 +51,6 @@ ag.set_ylabel("+ guard", rotation=0, ha="right", va="center", fontsize=7.5, colo
 ag.set_xticks(x); ag.set_xticklabels([r[0] for r in data], fontsize=7.5)
 ag.tick_params(axis="x", length=0, pad=5)
 ag.set_xlim(-0.55, len(data) - 0.45)
-fig.text(0.99, 0.005, "$^{\\dagger}$by Prop. 3 (circuit distance 7 checked exactly);\nall other counts by enumeration",
+fig.text(0.99, 0.005, "$^{\\dagger}$by Prop. 2 (circuit distance $\\geq$7 checked exactly);\nall other counts by enumeration",
          ha="right", va="bottom", fontsize=7, color=MUTED)
 save(fig, "fig2_teaser")

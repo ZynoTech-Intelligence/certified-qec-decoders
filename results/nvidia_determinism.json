@@ -1,0 +1,133 @@
+{
+ "d5_Fast": {
+  "certified_failing_pairs": 450,
+  "random_pairs": 20000,
+  "runs": {
+   "gpu_fp16_b1024": {
+    "failing_pairs_still_failing": 450,
+    "random_pairs_failing": 5,
+    "prediction_changes_vs_gpu_fp16_b1024": 0
+   },
+   "gpu_fp16_b7": {
+    "failing_pairs_still_failing": 450,
+    "random_pairs_failing": 5,
+    "prediction_changes_vs_gpu_fp16_b1024": 0
+   },
+   "gpu_fp16_b1": {
+    "failing_pairs_still_failing": 450,
+    "random_pairs_failing": 5,
+    "prediction_changes_vs_gpu_fp16_b1024": 0
+   },
+   "gpu_fp32_b1024": {
+    "failing_pairs_still_failing": 449,
+    "random_pairs_failing": 5,
+    "prediction_changes_vs_gpu_fp16_b1024": 1
+   },
+   "cpu_fp32_b1024": {
+    "failing_pairs_still_failing": 449,
+    "random_pairs_failing": 5,
+    "prediction_changes_vs_gpu_fp16_b1024": 1
+   }
+  }
+ },
+ "d5_Accurate": {
+  "certified_failing_pairs": 281,
+  "random_pairs": 20000,
+  "runs": {
+   "gpu_fp16_b1024": {
+    "failing_pairs_still_failing": 281,
+    "random_pairs_failing": 7,
+    "prediction_changes_vs_gpu_fp16_b1024": 0
+   },
+   "gpu_fp16_b7": {
+    "failing_pairs_still_failing": 281,
+    "random_pairs_failing": 7,
+    "prediction_changes_vs_gpu_fp16_b1024": 0
+   },
+   "gpu_fp16_b1": {
+    "failing_pairs_still_failing": 281,
+    "random_pairs_failing": 7,
+    "prediction_changes_vs_gpu_fp16_b1024": 0
+   },
+   "gpu_fp32_b1024": {
+    "failing_pairs_still_failing": 280,
+    "random_pairs_failing": 7,
+    "prediction_changes_vs_gpu_fp16_b1024": 1
+   },
+   "cpu_fp32_b1024": {
+    "failing_pairs_still_failing": 281,
+    "random_pairs_failing": 7,
+    "prediction_changes_vs_gpu_fp16_b1024": 0
+   }
+  }
+ },
+ "d7_Fast": {
+  "certified_failing_pairs": 1,
+  "random_pairs": 20000,
+  "runs": {
+   "gpu_fp16_b1024": {
+    "failing_pairs_still_failing": 1,
+    "random_pairs_failing": 0,
+    "prediction_changes_vs_gpu_fp16_b1024": 0
+   },
+   "gpu_fp16_b7": {
+    "failing_pairs_still_failing": 1,
+    "random_pairs_failing": 0,
+    "prediction_changes_vs_gpu_fp16_b1024": 0
+   },
+   "gpu_fp16_b1": {
+    "failing_pairs_still_failing": 1,
+    "random_pairs_failing": 0,
+    "prediction_changes_vs_gpu_fp16_b1024": 0
+   },
+   "gpu_fp32_b1024": {
+    "failing_pairs_still_failing": 1,
+    "random_pairs_failing": 0,
+    "prediction_changes_vs_gpu_fp16_b1024": 0
+   },
+   "cpu_fp32_b1024": {
+    "failing_pairs_still_failing": 1,
+    "random_pairs_failing": 0,
+    "prediction_changes_vs_gpu_fp16_b1024": 0
+   }
+  },
+  "pair_136_818": {
+   "gpu_fp16_b1024": true,
+   "gpu_fp16_b7": true,
+   "gpu_fp16_b1": true,
+   "gpu_fp32_b1024": true,
+   "cpu_fp32_b1024": true
+  }
+ },
+ "d7_Accurate": {
+  "certified_failing_pairs": 0,
+  "random_pairs": 20000,
+  "runs": {
+   "gpu_fp16_b1024": {
+    "failing_pairs_still_failing": 0,
+    "random_pairs_failing": 0,
+    "prediction_changes_vs_gpu_fp16_b1024": 0
+   },
+   "gpu_fp16_b7": {
+    "failing_pairs_still_failing": 0,
+    "random_pairs_failing": 0,
+    "prediction_changes_vs_gpu_fp16_b1024": 0
+   },
+   "gpu_fp16_b1": {
+    "failing_pairs_still_failing": 0,
+    "random_pairs_failing": 0,
+    "prediction_changes_vs_gpu_fp16_b1024": 0
+   },
+   "gpu_fp32_b1024": {
+    "failing_pairs_still_failing": 0,
+    "random_pairs_failing": 0,
+    "prediction_changes_vs_gpu_fp16_b1024": 0
+   },
+   "cpu_fp32_b1024": {
+    "failing_pairs_still_failing": 0,
+    "random_pairs_failing": 0,
+    "prediction_changes_vs_gpu_fp16_b1024": 0
+   }
+  }
+ }
+}

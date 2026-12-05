@@ -1,0 +1,20 @@
+{
+ "N": 1687,
+ "pairs": 1422141,
+ "seconds": 3.5,
+ "weights_p3e-3": {
+  "failing_pairs": 588,
+  "in_certified_588": 588,
+  "true_no_flip": 588
+ },
+ "equal_weights": {
+  "failing_pairs": 0,
+  "in_certified_588": 0,
+  "true_no_flip": 0
+ },
+ "weights_p1e-3": {
+  "failing_pairs": 0,
+  "in_certified_588": 0,
+  "true_no_flip": 0
+ }
+}

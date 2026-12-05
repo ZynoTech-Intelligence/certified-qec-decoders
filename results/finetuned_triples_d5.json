@@ -1,0 +1,35 @@
+{
+ "original": {
+  "anneal": [
+   5954,
+   5801,
+   5752
+  ],
+  "random": [
+   1218,
+   1283,
+   1288
+  ],
+  "distinct_found_union": 21150,
+  "seeds": [
+   100,
+   101,
+   102
+  ],
+  "note": "from logs/39_finetuned_triples_original.log; not re-verified"
+ },
+ "allpairs_round8": {
+  "anneal": [
+   5012,
+   5138,
+   4993
+  ],
+  "random": [
+   1126,
+   1154,
+   1171
+  ],
+  "verified_distinct": 18478,
+  "distinct": 18478
+ }
+}

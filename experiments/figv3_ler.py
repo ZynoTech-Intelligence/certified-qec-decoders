@@ -43,7 +43,7 @@ for ax, d, letter in zip(axs, ("5", "7"), "ab"):
         fr = cur[d]["fine"]
         yc = float(np.exp(np.interp(np.log(xc), np.log([r["p"] for r in fr]), np.log([r["MWPM"] for r in fr]))))
         ax.plot(xc, yc, "o", ms=7, mfc="none", mec=INK, mew=0.9, zorder=5)
-        ax.annotate(f"crossover\np $\\geq$ {xc*1e4:.1f}$\\times10^{{-4}}$", (xc, yc), xytext=(3.2e-4, 3e-11),
+        ax.annotate(f"crossover\np $\\approx$ {xc*1e4:.1f}$\\times10^{{-4}}$", (xc, yc), xytext=(3.2e-4, 3e-11),
                     fontsize=7.5, ha="left", va="center",
                     arrowprops=dict(arrowstyle="-", color=INK, lw=0.6, shrinkB=4))
     ax.set_title(f"d = {d}", pad=3)

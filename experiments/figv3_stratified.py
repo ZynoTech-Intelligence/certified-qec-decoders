@@ -1,4 +1,4 @@
-"""Fig 9: d=7 LER near the crossover. Lines: computed curves (28_ler_curves_v2.py, bands shaded).
+"""Fig 9: d=7 LER near the crossover. Lines: computed curves (35_ler_curves_v3.py, bands shaded).
 Points: direct stratified simulation (31_stratified_d7.py / 31b), 95% intervals."""
 import json
 
@@ -18,6 +18,10 @@ for k, c, lab in (("MWPM", DEC["MWPM"], "MWPM"), ("GNN", DEC["Lange"], "GNN"), (
     lo = np.array([r[k]["lo"] for r in new]); hi = np.array([r[k]["hi"] for r in new])
     off = {"MWPM": 0.97, "GNN": 1.0, "GNN+guard": 1.03}[k]
     ax.errorbar(x * off, y, yerr=[y - lo, hi - y], fmt="o", color=c, ms=3.5, capsize=2, elinewidth=0.8, mec="white", mew=0.4)
+v2 = json.load(open(ROOT / "results/ler_curves_final_v2.json"))["7"]["fine"]
+P2 = np.array([r["p"] for r in v2]); m2 = (P2 >= 1e-4) & (P2 <= 5e-4)
+ax.plot(P2[m2], [v2[i]["GNN"] for i in np.flatnonzero(m2)], color=DEC["Lange"], lw=0.9, ls=(0, (3, 2)),
+        label="GNN, 594 known triples only")
 ax.set_xscale("log"); ax.set_yscale("log"); ax.set_xlabel("physical error rate $p$"); ax.set_ylabel("logical error rate")
 ax.legend(fontsize=6.5, loc="upper left"); panel(ax, "a")
 x = np.array([r["p"] for r in new])
