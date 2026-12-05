@@ -7,6 +7,8 @@ Same as 28_ler_curves_v2.py, except at d=7:
     spectrum samples (2e6 at w = 4..6, 1e5 above) and are drawn from the exact law.
   * GNN w = 3: point = max(sampled 21/3e7, exact part of the 1,132 known triples); the lower end is the
     exact known-triple part (a strict lower bound), the upper end is the Wilson upper end.
+  * MWPM w = 3 is sampled (0 of 3e7), not certified: point 0, Wilson upper end added to the band
+    (round-2 review fix; earlier v3 treated it as an exact zero). The guarded GNN's w <= 3 zeros are exact.
   * w = 11..20 as in v2 (spectrum_lange_d7_tail.json); P(W > 20) added to the upper ends.
 The f_w for w >= 3 are sampled point estimates with approximate Wilson bands, not bounds.
 d=5 is unchanged (copied from the v2 output).
@@ -78,8 +80,9 @@ def row(p):
     for k in KEYS:
         mid = lo = hi = 0.0
         for w in range(3, wmax + 1):
-            if k != "GNN" and w <= t:
-                continue
+            if k == "GNN+guard" and w <= t:
+                continue  # exact zero by Proposition guard3
+            # MWPM w = 3: sampled (0 failures in 3e7), not certified; point 0, Wilson upper end in the band
             kf, n_ = fw[k][w]
             f = kf / n_
             a, b = wilson(kf, n_)
@@ -134,12 +137,22 @@ def sci(x):
     return f"${m}\\times10^{{{int(e)}}}$"
 
 
+def psci(x):
+    m, e = f"{x:.0e}".split("e")
+    return f"$10^{{{int(e)}}}$" if m == "1" else f"${m}\\times10^{{{int(e)}}}$"
+
+
 lines = [r"\begin{table}[ht]", r"  \centering",
          r"  \caption{Logical error rate from \cref{eq:spectrum}, summed up to $w=" + str(wmax)
          + r"$ at $d=7$ and $w=" + str(out['5']['wmax']) + r"$ at $d=5$, with approximate 95\% bands in brackets "
          r"(values behind \cref{fig:ler}). The upper ends include the remaining mass $P(W>w_{\max})$ as certain failure. "
          r"At $d=7$, $f_3,\dots,f_{10}$ come from the direct stratified samples (\cref{sec:res-direct}); the lower end of the GNN "
          r"band uses only the exact part of the 1,132 known failing triples for $f_3$. "
+         r"MWPM's $f_3$ at $d=7$ is sampled (0 failures in $3\times10^7$ triples), so its upper end includes the Wilson "
+         r"upper end of that stratum; the guarded GNN's $f_1,f_2,f_3$ are exact zeros (\cref{prop:guard3}). "
+         r"Point values agree with those of \cref{tab:direct}; bands differ slightly because \cref{tab:direct} uses the Wilson "
+         r"lower end for the GNN's $f_3$ instead of the known-triple bound and adds $P(W>10)$ as failure instead of the "
+         r"$w=11$ to 20 terms (so upper ends can differ in the third digit). "
          r"``Pairs'' is the exact part from the certified failing pairs of the plain GNN. All $f_w$ with $w\ge3$ are "
          r"sampled point estimates, not bounds.}",
          r"  \label{tab:ler-full}", r"  \small", r"  \resizebox{\textwidth}{!}{\begin{tabular}{rrllll}",
@@ -149,7 +162,7 @@ for dd in ("5", "7"):
         lines.append(r"    \midrule")
     for r in out[dd]["rows"]:
         cells = [f"{sci(r[k])} [{sci(r[k+'_lo'])}, {sci(r[k+'_hi'])}]" for k in KEYS]
-        lines.append(f"    {dd} & {sci(r['p'])} & " + " & ".join(cells) + f" & {sci(r['floor'])} \\\\")
+        lines.append(f"    {dd} & {psci(r['p'])} & " + " & ".join(cells) + f" & {sci(r['floor'])} \\\\")
 lines += [r"    \bottomrule", r"  \end{tabular}}", r"\end{table}"]
 open(ROOT.parent / "draft/shared/ler_table.tex", "w").write("\n".join(lines) + "\n")
 print("wrote ler_table.tex")

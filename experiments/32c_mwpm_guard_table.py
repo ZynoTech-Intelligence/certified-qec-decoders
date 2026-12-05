@@ -7,7 +7,7 @@ R = json.load(open(ROOT / "results/mwpm_guard.json"))
 plain = {("lange_d5", "w2", "GNN"): 27, ("lange_d7", "w2", "GNN"): 8, ("lange_d7", "w3_known", "GNN"): 594,
          ("nvidia_d5", "w2", "PyMatching"): 588, ("nvidia_d5", "w2", "Fast"): 450, ("nvidia_d5", "w2", "Accurate"): 281}
 lab = {"lange_d5": "Uniform $d=5$", "lange_d7": "Uniform $d=7$", "nvidia_d5": "NVIDIA $d=5$"}
-sl = {"w2": "all pairs", "w3_known": "594 known triples", "w3_random": "$2\\times10^6$ random triples"}
+sl = {"w2": "all pairs", "w3_known": "first 594 known triples", "w3_random": "1,998,992 random triples"}
 L = [r"\begin{tabular}{lllrrrrrr}", r"\toprule",
      r" & & & \multicolumn{2}{c}{not covered} & \multicolumn{4}{c}{failures} \\",
      r"\cmidrule(lr){4-5}\cmidrule(lr){6-9}",

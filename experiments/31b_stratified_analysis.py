@@ -63,6 +63,8 @@ for ps in sorted(st["exact12"], key=float):
             lo, hi = wilson(f * neff, neff)
             if k == "GNN" and w == 3:
                 f, lo, hi = max(f, f3lb), max(lo, f3lb), max(hi, f3lb)
+            if k == "GNN+guard" and w == 3:
+                lo = hi = 0.0  # exact zero by Proposition guard3 (0 sampled failures as well)
             srow[k] = {"f": f, "lo": lo, "hi": hi, "fails": b["n_fail"][k]}
             tot[k][0] += P[w] * f; tot[k][1] += P[w] * lo; tot[k][2] += P[w] * hi
         # bootstrap over joint outcome categories
