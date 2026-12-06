@@ -12,6 +12,9 @@ Arms
   attack    : the hard set is built only from the annealing attack (4e5 calls, w=2). Training stops when
               the attack finds no failing pair (the attacker's "looks robust" signal), or at MAX_ROUNDS.
               The exact certificate is still run after every round for evaluation only (never trained on).
+  plain     : control (phase 4). Same loop and replay data, but NO hard set: plain fine-tuning on normal data
+              only for exactly --max_rounds rounds. The certificate is run after every round for evaluation
+              only. Every round model is kept so held-out LER can be measured at a matched step count.
 Rounds: STEPS training steps, then the certificate (and, for attack, the attack). Seeds change torch init
 order of hard batches, Stim sampler seeds and attack seeds; the start model is always the released weights.
 Held-out LER (seed 777, never used in training) at p = 1..4e-3, paired with the original, at the end.
@@ -48,7 +51,7 @@ ap.add_argument("--lam", type=float, default=1.0)
 ap.add_argument("--lr", type=float, default=1e-5)
 ap.add_argument("--enum_b", type=int, default=8192)
 ap.add_argument("--eval_scale", type=float, default=1.0)
-ap.add_argument("--min_rounds", type=int, default=0)  # certified arm: keep training (still against the hard set) until this many rounds AND the certificate passes
+ap.add_argument("--min_rounds", type=int, default=0)  # certified and attack arms: keep training (still against the hard set) until this many rounds AND the certificate passes
 a = ap.parse_args()
 D = a.d
 TRAIN_P = [1e-3, 2e-3, 3e-3, 4e-3, 5e-3]
@@ -189,6 +192,8 @@ if state["phase"] == "init":
     rec = {"round": 0, "cert_fail_w1": sum(len(x) == 1 for x in bad), "cert_fail_w2": sum(len(x) == 2 for x in bad)}
     if a.arm == "certified":
         log["hard"] = bad
+    elif a.arm == "plain":
+        log["hard"] = []
     else:
         found = attack(0)
         rec["attack_found"] = len(found)
@@ -203,7 +208,7 @@ while state["phase"] != "final":
     last = log["rounds"][-1]
     stop_c = a.arm == "certified" and last["cert_fail_w1"] + last["cert_fail_w2"] == 0 and last["round"] > 0 \
         and last["round"] >= a.min_rounds
-    stop_a = a.arm == "attack" and last["round"] > 0 and last["attack_found"] == 0
+    stop_a = a.arm == "attack" and last["round"] > 0 and last["attack_found"] == 0 and last["round"] >= a.min_rounds
     if stop_c or stop_a or state["round"] >= a.max_rounds:
         log["stop_reason"] = "certificate passed" if stop_c else ("attack found nothing" if stop_a else "max rounds")
         state["phase"] = "final"; ckpt(); break
@@ -218,6 +223,8 @@ while state["phase"] != "final":
         hs = {tuple(x) for x in log["hard"]}
         if a.arm == "certified":
             new = [x for x in bad if tuple(x) not in hs]
+        elif a.arm == "plain":
+            new = []
         else:
             found = attack(r)
             rec["attack_found"] = len(found)
@@ -255,7 +262,7 @@ if "ler" not in log:
     torch.save(net.model.state_dict(), DIR / "model_final.pt")
     log["done"] = True
     ckpt()
-    for f in DIR.glob("model_round*.pt"):
+    for f in ([] if a.arm == "plain" else DIR.glob("model_round*.pt")):
         if f.name != f"model_round{state['round']}.pt":
             f.unlink()
 print("DONE", flush=True)

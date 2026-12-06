@@ -34,7 +34,7 @@ def mcnemar(b, c):
 
 out = {}
 for d in (5, 7):
-    for arm in ("certified", "attack", "certified_min8"):
+    for arm in ("certified", "attack", "certified_min8", "attack_min8", "plain"):
         runs = []
         for f in sorted((ROOT / "results/certtrain").glob(f"d{d}_{arm}_s*/log.json")):
             lg = json.load(open(f))
@@ -59,8 +59,8 @@ for d in (5, 7):
                    "final_fail_w2": last["cert_fail_w2"], "deff_certified_lower": deff if fails else ">=3",
                    "per_round_fail": [x["cert_fail_w1"] + x["cert_fail_w2"] for x in lg["rounds"]],
                    "wall_min": lg["rounds"][-1]["wall_sec"] / 60, "wall_min_incl_eval": lg["wall_sec_total"] / 60, "train_min": lg["train_sec"] / 60, "enum_min": lg["enum_sec"] / 60,
-                   "attack_min": lg["attack_sec"] / 60, "hard_final": len(lg["hard"]), "ler": {}}
-            if arm == "attack":
+                   "attack_min": lg.get("attack_sec", 0) / 60, "hard_final": len(lg["hard"]), "ler": {}}
+            if arm.startswith("attack"):
                 row["attack_found_per_round"] = [x.get("attack_found") for x in lg["rounds"]]
                 row["shipped_broken"] = fails > 0
             for p, e in lg["ler"].items():
