@@ -1,0 +1,182 @@
+{
+ "results/stratified_d7.json": {
+  "ratios": {
+   "0.00015": 1.8602509476546971,
+   "0.0002": 1.246200185898629,
+   "0.0003": 0.7972619351704975
+  },
+  "ratio_ci": {
+   "0.00015": [
+    1.651471416115367,
+    2.1033886612718926
+   ],
+   "0.0002": [
+    1.1026271042076377,
+    1.4056844642021504
+   ],
+   "0.0003": [
+    0.7158829381103801,
+    0.8867037259892594
+   ]
+  },
+  "crossover_point": 0.0002442303952048809,
+  "draws": 4000,
+  "draws_with_crossing": 4000,
+  "crossover_ci": [
+   0.00022091308879988223,
+   0.00026849508161210477
+  ],
+  "draws_gnn_better_everywhere": 0,
+  "draws_gnn_worse_everywhere": 0,
+  "note": "samples are shared across p (common random numbers in the bootstrap)"
+ },
+ "results/stratified_d7_cert_s0.json": {
+  "ratios": {
+   "0.00015": 0.8108024356670497,
+   "0.0002": 0.6933904154631935,
+   "0.0003": 0.5803921363347702
+  },
+  "ratio_ci": {
+   "0.00015": [
+    0.6492444117093474,
+    0.9922120197495233
+   ],
+   "0.0002": [
+    0.5804290168903172,
+    0.8185166566468289
+   ],
+   "0.0003": [
+    0.5125047380070912,
+    0.6571898332047624
+   ]
+  },
+  "crossover_point": null,
+  "draws": 4000,
+  "draws_with_crossing": 87,
+  "crossover_ci": [
+   0.0001502051999321986,
+   0.0001702732020719175
+  ],
+  "draws_gnn_better_everywhere": 3913,
+  "draws_gnn_worse_everywhere": 0,
+  "note": "samples are shared across p (common random numbers in the bootstrap)"
+ },
+ "results/stratified_d7_cert_trip_s0.json": {
+  "ratios": {
+   "0.00015": 0.7320927542939977,
+   "0.0002": 0.6595894475400074,
+   "0.0003": 0.591136087805149
+  },
+  "ratio_ci": {
+   "0.00015": [
+    0.6051156349450275,
+    0.8783488339010516
+   ],
+   "0.0002": [
+    0.5662651386220503,
+    0.7605911100015141
+   ],
+   "0.0003": [
+    0.5320086027751316,
+    0.6547008415381103
+   ]
+  },
+  "crossover_point": null,
+  "draws": 4000,
+  "draws_with_crossing": 4,
+  "crossover_ci": null,
+  "draws_gnn_better_everywhere": 3996,
+  "draws_gnn_worse_everywhere": 0,
+  "note": "samples are shared across p (common random numbers in the bootstrap)"
+ },
+ "results/stratified_d7_cert_trip_s1.json": {
+  "ratios": {
+   "0.00015": 0.7341835610238745,
+   "0.0002": 0.6561759659946441,
+   "0.0003": 0.5837292766399387
+  },
+  "ratio_ci": {
+   "0.00015": [
+    0.6016736351571421,
+    0.8891572046824963
+   ],
+   "0.0002": [
+    0.5607760981785531,
+    0.7641586924350541
+   ],
+   "0.0003": [
+    0.5228559289393152,
+    0.6503898729276751
+   ]
+  },
+  "crossover_point": null,
+  "draws": 4000,
+  "draws_with_crossing": 4,
+  "crossover_ci": null,
+  "draws_gnn_better_everywhere": 3996,
+  "draws_gnn_worse_everywhere": 0,
+  "note": "samples are shared across p (common random numbers in the bootstrap)"
+ },
+ "results/stratified_d7_cert_s1.json": {
+  "ratios": {
+   "0.00015": 0.9435400191805008,
+   "0.0002": 0.7770132654807113,
+   "0.0003": 0.6171540911062281
+  },
+  "ratio_ci": {
+   "0.00015": [
+    0.7481482466254734,
+    1.1551814638845557
+   ],
+   "0.0002": [
+    0.643501260879411,
+    0.9244360225552739
+   ],
+   "0.0003": [
+    0.5405677031180378,
+    0.7006247408010381
+   ]
+  },
+  "crossover_point": null,
+  "draws": 4000,
+  "draws_with_crossing": 1089,
+  "crossover_ci": [
+   0.00015055320319971527,
+   0.000191488735536986
+  ],
+  "draws_gnn_better_everywhere": 2911,
+  "draws_gnn_worse_everywhere": 0,
+  "note": "samples are shared across p (common random numbers in the bootstrap)"
+ },
+ "results/stratified_d7_cert_s2.json": {
+  "ratios": {
+   "0.00015": 0.8737239953205679,
+   "0.0002": 0.7352138075831369,
+   "0.0003": 0.6014757459925133
+  },
+  "ratio_ci": {
+   "0.00015": [
+    0.6998077019597516,
+    1.0689276244503738
+   ],
+   "0.0002": [
+    0.6086763610622424,
+    0.8727016425048152
+   ],
+   "0.0003": [
+    0.5290828884130551,
+    0.6804965655625302
+   ]
+  },
+  "crossover_point": null,
+  "draws": 4000,
+  "draws_with_crossing": 372,
+  "crossover_ci": [
+   0.00015025033419480295,
+   0.00018707876982857852
+  ],
+  "draws_gnn_better_everywhere": 3628,
+  "draws_gnn_worse_everywhere": 0,
+  "note": "samples are shared across p (common random numbers in the bootstrap)"
+ }
+}

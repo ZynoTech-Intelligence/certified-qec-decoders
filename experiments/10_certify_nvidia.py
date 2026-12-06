@@ -20,6 +20,7 @@ ap.add_argument("--d", type=int, default=5)
 ap.add_argument("--p", type=float, default=0.003)
 ap.add_argument("--w_max", type=int, default=2)
 ap.add_argument("--models", nargs="+", default=["fast"])
+ap.add_argument("--out", default=None)  # phase 3: separate file for the p=1e-3 matcher weights
 a = ap.parse_args()
 
 out = {}
@@ -38,4 +39,4 @@ print(f"  PyMatching only (same DEM): {pm.summary()}", flush=True)
 out["pymatching"] = {"total": pm.total, "failures": pm.failures}
 out["meta"] = {"d": a.d, "p": a.p, "rounds": a.d, "basis": "Z", "code_rotation": "XV",
                "num_faults": fm.num_faults, "nvidia_commit": "8eaf5797cf578e770af631ca422f79dc2d71a6ca"}
-json.dump(out, open(ROOT / "results" / f"cert_nvidia_d{a.d}.json", "w"), indent=1)
+json.dump(out, open(ROOT / "results" / (a.out or f"cert_nvidia_d{a.d}.json"), "w"), indent=1)

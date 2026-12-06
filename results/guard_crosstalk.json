@@ -1,0 +1,32 @@
+{
+ "xt_factor": 0.5,
+ "crosstalk_pairs": 20,
+ "N_base": 1687,
+ "N_crosstalk": 1967,
+ "conflicts_base": 0,
+ "conflicts_crosstalk_table": 11425,
+ "exact_test_xt_table_base": {
+  "sets": 1935528,
+  "hits": 1162229,
+  "wrong": 5949,
+  "miss": 773299
+ },
+ "sampled_p0.001": {
+  "shots": 500000,
+  "net": 446,
+  "guard_base": 442,
+  "guard_true": 732,
+  "hit_base": 472120,
+  "fixed": 7,
+  "broken": 3
+ },
+ "sampled_p0.003": {
+  "shots": 500000,
+  "net": 5019,
+  "guard_base": 5026,
+  "guard_true": 5613,
+  "hit_base": 275428,
+  "fixed": 6,
+  "broken": 13
+ }
+}

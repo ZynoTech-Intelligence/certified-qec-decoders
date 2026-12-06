@@ -1,0 +1,38 @@
+{
+ "nv_N": 1687,
+ "nv_mechanisms_identical_p1e-3_vs_p3e-3": true,
+ "un_N": 1687,
+ "un_mechanisms_identical_p1e-3_vs_p3e-3": true,
+ "nv_table_entries": 1023679,
+ "nv_table_conflicts": 0,
+ "un_table_entries": 1023679,
+ "un_table_conflicts": 0,
+ "exact_test_nv_table_un": {
+  "sets": 1423828,
+  "hits": 1423828,
+  "wrong": 0
+ },
+ "exact_test_un_table_nv": {
+  "sets": 1423828,
+  "hits": 1423828,
+  "wrong": 0
+ },
+ "sampled_nv_p0.001": {
+  "shots": 500000,
+  "net": 89,
+  "guard_nv": 84,
+  "guard_un": 84,
+  "hit_nv": 478987,
+  "hit_un": 478987,
+  "changed_un_vs_nv": 0
+ },
+ "sampled_nv_p0.003": {
+  "shots": 500000,
+  "net": 1973,
+  "guard_nv": 1972,
+  "guard_un": 1972,
+  "hit_nv": 300307,
+  "hit_un": 300307,
+  "changed_un_vs_nv": 0
+ }
+}
