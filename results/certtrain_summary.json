@@ -1931,6 +1931,1425 @@
   ],
   "certified_seeds": 5
  },
+ "d5_attack_min8": {
+  "n_seeds": 5,
+  "seeds": [
+   {
+    "seed": 0,
+    "rounds": 8,
+    "stop": "attack found nothing",
+    "final_fail_w1": 0,
+    "final_fail_w2": 0,
+    "deff_certified_lower": ">=3",
+    "per_round_fail": [
+     27,
+     19,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "wall_min": 41.90444799264272,
+    "wall_min_incl_eval": 47.41231602032979,
+    "train_min": 30.04518917401632,
+    "enum_min": 7.894506045182546,
+    "attack_min": 3.9494348486264546,
+    "hard_final": 31,
+    "ler": {
+     "0.001": {
+      "shots": 2000000,
+      "orig_fail": 117,
+      "ft_fail": 113,
+      "orig_ci": [
+       4.881687658312124e-05,
+       7.010369499424487e-05
+      ],
+      "ft_ci": [
+       4.6998883603493765e-05,
+       6.79216956570576e-05
+      ],
+      "orig_only": 14,
+      "ft_only": 10,
+      "mcnemar_p": 0.5412561893463135
+     },
+     "0.002": {
+      "shots": 1000000,
+      "orig_fail": 536,
+      "ft_fail": 548,
+      "orig_ci": [
+       0.0004925131440506718,
+       0.0005833243230121148
+      ],
+      "ft_ci": [
+       0.0005040088145208101,
+       0.0005958285603439305
+      ],
+      "orig_only": 46,
+      "ft_only": 58,
+      "mcnemar_p": 0.28069032903417923
+     },
+     "0.003": {
+      "shots": 1000000,
+      "orig_fail": 1948,
+      "ft_fail": 1960,
+      "orig_ci": [
+       0.0018634697373004852,
+       0.002036356881125577
+      ],
+      "ft_ci": [
+       0.0018752044987558265,
+       0.0020486220274721907
+      ],
+      "orig_only": 201,
+      "ft_only": 213,
+      "mcnemar_p": 0.5888225418579742
+     },
+     "0.004": {
+      "shots": 1000000,
+      "orig_fail": 4742,
+      "ft_fail": 4750,
+      "orig_ci": [
+       0.00460923991225037,
+       0.0048785652393973575
+      ],
+      "ft_ci": [
+       0.0046171269025919275,
+       0.0048866781875904364
+      ],
+      "orig_only": 523,
+      "ft_only": 531,
+      "mcnemar_p": 0.8293010304972976
+     }
+    },
+    "attack_found_per_round": [
+     18,
+     12,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "shipped_broken": false
+   },
+   {
+    "seed": 1,
+    "rounds": 9,
+    "stop": "attack found nothing",
+    "final_fail_w1": 0,
+    "final_fail_w2": 0,
+    "deff_certified_lower": ">=3",
+    "per_round_fail": [
+     27,
+     11,
+     4,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    "wall_min": 39.55414880514145,
+    "wall_min_incl_eval": 44.688545846939085,
+    "train_min": 28.07964671055476,
+    "enum_min": 7.790789989630381,
+    "attack_min": 3.666430401802063,
+    "hard_final": 35,
+    "ler": {
+     "0.001": {
+      "shots": 2000000,
+      "orig_fail": 117,
+      "ft_fail": 112,
+      "orig_ci": [
+       4.881687658312124e-05,
+       7.010369499424487e-05
+      ],
+      "ft_ci": [
+       4.654488239938167e-05,
+       6.737569878196599e-05
+      ],
+      "orig_only": 14,
+      "ft_only": 9,
+      "mcnemar_p": 0.4048728942871094
+     },
+     "0.002": {
+      "shots": 1000000,
+      "orig_fail": 536,
+      "ft_fail": 536,
+      "orig_ci": [
+       0.0004925131440506718,
+       0.0005833243230121148
+      ],
+      "ft_ci": [
+       0.0004925131440506718,
+       0.0005833243230121148
+      ],
+      "orig_only": 46,
+      "ft_only": 46,
+      "mcnemar_p": 1.0
+     },
+     "0.003": {
+      "shots": 1000000,
+      "orig_fail": 1948,
+      "ft_fail": 1939,
+      "orig_ci": [
+       0.0018634697373004852,
+       0.002036356881125577
+      ],
+      "ft_ci": [
+       0.0018546692055499648,
+       0.0020271574820246315
+      ],
+      "orig_only": 222,
+      "ft_only": 213,
+      "mcnemar_p": 0.7013433427064988
+     },
+     "0.004": {
+      "shots": 1000000,
+      "orig_fail": 4742,
+      "ft_fail": 4705,
+      "orig_ci": [
+       0.00460923991225037,
+       0.0048785652393973575
+      ],
+      "ft_ci": [
+       0.004572763843539438,
+       0.004841041592385599
+      ],
+      "orig_only": 541,
+      "ft_only": 504,
+      "mcnemar_p": 0.2654250599200759
+     }
+    },
+    "attack_found_per_round": [
+     19,
+     11,
+     3,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    "shipped_broken": false
+   },
+   {
+    "seed": 2,
+    "rounds": 10,
+    "stop": "attack found nothing",
+    "final_fail_w1": 0,
+    "final_fail_w2": 0,
+    "deff_certified_lower": ">=3",
+    "per_round_fail": [
+     27,
+     9,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    "wall_min": 43.868020661671956,
+    "wall_min_incl_eval": 50.96789110104243,
+    "train_min": 31.322534040609995,
+    "enum_min": 8.816442632675171,
+    "attack_min": 3.705359450976054,
+    "hard_final": 32,
+    "ler": {
+     "0.001": {
+      "shots": 2000000,
+      "orig_fail": 117,
+      "ft_fail": 113,
+      "orig_ci": [
+       4.881687658312124e-05,
+       7.010369499424487e-05
+      ],
+      "ft_ci": [
+       4.6998883603493765e-05,
+       6.79216956570576e-05
+      ],
+      "orig_only": 15,
+      "ft_only": 11,
+      "mcnemar_p": 0.557197093963623
+     },
+     "0.002": {
+      "shots": 1000000,
+      "orig_fail": 536,
+      "ft_fail": 554,
+      "orig_ci": [
+       0.0004925131440506718,
+       0.0005833243230121148
+      ],
+      "ft_ci": [
+       0.000509758720132482,
+       0.0006020786086332359
+      ],
+      "orig_only": 48,
+      "ft_only": 66,
+      "mcnemar_p": 0.11093931188461267
+     },
+     "0.003": {
+      "shots": 1000000,
+      "orig_fail": 1948,
+      "ft_fail": 1926,
+      "orig_ci": [
+       0.0018634697373004852,
+       0.002036356881125577
+      ],
+      "ft_ci": [
+       0.0018419581496545386,
+       0.002013868637801274
+      ],
+      "orig_only": 217,
+      "ft_only": 195,
+      "mcnemar_p": 0.3008511621307769
+     },
+     "0.004": {
+      "shots": 1000000,
+      "orig_fail": 4742,
+      "ft_fail": 4709,
+      "orig_ci": [
+       0.00460923991225037,
+       0.0048785652393973575
+      ],
+      "ft_ci": [
+       0.004576707101866308,
+       0.004845098303326046
+      ],
+      "orig_only": 533,
+      "ft_only": 500,
+      "mcnemar_p": 0.3194282882219565
+     }
+    },
+    "attack_found_per_round": [
+     22,
+     7,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    "shipped_broken": false
+   },
+   {
+    "seed": 3,
+    "rounds": 8,
+    "stop": "attack found nothing",
+    "final_fail_w1": 0,
+    "final_fail_w2": 0,
+    "deff_certified_lower": ">=3",
+    "per_round_fail": [
+     27,
+     9,
+     1,
+     0,
+     7,
+     0,
+     0,
+     1,
+     0
+    ],
+    "wall_min": 44.28902899424235,
+    "wall_min_incl_eval": 49.21545213858287,
+    "train_min": 32.103751027584075,
+    "enum_min": 8.257585867245991,
+    "attack_min": 3.911176947752635,
+    "hard_final": 39,
+    "ler": {
+     "0.001": {
+      "shots": 2000000,
+      "orig_fail": 117,
+      "ft_fail": 116,
+      "orig_ci": [
+       4.881687658312124e-05,
+       7.010369499424487e-05
+      ],
+      "ft_ci": [
+       4.83620852463417e-05,
+       6.955848825182074e-05
+      ],
+      "orig_only": 12,
+      "ft_only": 11,
+      "mcnemar_p": 1.0
+     },
+     "0.002": {
+      "shots": 1000000,
+      "orig_fail": 536,
+      "ft_fail": 538,
+      "orig_ci": [
+       0.0004925131440506718,
+       0.0005833243230121148
+      ],
+      "ft_ci": [
+       0.0004944287000692985,
+       0.0005854087516271469
+      ],
+      "orig_only": 49,
+      "ft_only": 51,
+      "mcnemar_p": 0.9204107626128213
+     },
+     "0.003": {
+      "shots": 1000000,
+      "orig_fail": 1948,
+      "ft_fail": 1940,
+      "orig_ci": [
+       0.0018634697373004852,
+       0.002036356881125577
+      ],
+      "ft_ci": [
+       0.0018556470194647007,
+       0.0020281796604267256
+      ],
+      "orig_only": 212,
+      "ft_only": 204,
+      "mcnemar_p": 0.731491376282839
+     },
+     "0.004": {
+      "shots": 1000000,
+      "orig_fail": 4742,
+      "ft_fail": 4728,
+      "orig_ci": [
+       0.00460923991225037,
+       0.0048785652393973575
+      ],
+      "ft_ci": [
+       0.004595437911968526,
+       0.004864367347243591
+      ],
+      "orig_only": 496,
+      "ft_only": 482,
+      "mcnemar_p": 0.6776552954331344
+     }
+    },
+    "attack_found_per_round": [
+     22,
+     9,
+     1,
+     0,
+     6,
+     0,
+     0,
+     1,
+     0
+    ],
+    "shipped_broken": false
+   },
+   {
+    "seed": 4,
+    "rounds": 8,
+    "stop": "attack found nothing",
+    "final_fail_w1": 0,
+    "final_fail_w2": 0,
+    "deff_certified_lower": ">=3",
+    "per_round_fail": [
+     27,
+     9,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "wall_min": 32.41070713996887,
+    "wall_min_incl_eval": 38.24814521074295,
+    "train_min": 23.21634420553843,
+    "enum_min": 6.156496175130209,
+    "attack_min": 3.0210232575734457,
+    "hard_final": 36,
+    "ler": {
+     "0.001": {
+      "shots": 2000000,
+      "orig_fail": 117,
+      "ft_fail": 115,
+      "orig_ci": [
+       4.881687658312124e-05,
+       7.010369499424487e-05
+      ],
+      "ft_ci": [
+       4.79074876209765e-05,
+       6.901308779798223e-05
+      ],
+      "orig_only": 12,
+      "ft_only": 10,
+      "mcnemar_p": 0.8318119049072266
+     },
+     "0.002": {
+      "shots": 1000000,
+      "orig_fail": 536,
+      "ft_fail": 530,
+      "orig_ci": [
+       0.0004925131440506718,
+       0.0005833243230121148
+      ],
+      "ft_ci": [
+       0.00048676742543917313,
+       0.0005770700877226361
+      ],
+      "orig_only": 51,
+      "ft_only": 45,
+      "mcnemar_p": 0.6100682661051768
+     },
+     "0.003": {
+      "shots": 1000000,
+      "orig_fail": 1948,
+      "ft_fail": 1949,
+      "orig_ci": [
+       0.0018634697373004852,
+       0.002036356881125577
+      ],
+      "ft_ci": [
+       0.0018644476027785465,
+       0.002037379007964345
+      ],
+      "orig_only": 222,
+      "ft_only": 223,
+      "mcnemar_p": 1.0
+     },
+     "0.004": {
+      "shots": 1000000,
+      "orig_fail": 4742,
+      "ft_fail": 4747,
+      "orig_ci": [
+       0.00460923991225037,
+       0.0048785652393973575
+      ],
+      "ft_ci": [
+       0.004614169269898,
+       0.004883635843333877
+      ],
+      "orig_only": 518,
+      "ft_only": 523,
+      "mcnemar_p": 0.9013427021441701
+     }
+    },
+    "attack_found_per_round": [
+     22,
+     8,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "shipped_broken": false
+   }
+  ],
+  "per_round": [
+   {
+    "round": 0,
+    "fail_mean": 27.0,
+    "fail_min": 27,
+    "fail_max": 27,
+    "per_seed": [
+     27,
+     27,
+     27,
+     27,
+     27
+    ],
+    "carried": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "round": 1,
+    "fail_mean": 11.4,
+    "fail_min": 9,
+    "fail_max": 19,
+    "per_seed": [
+     19,
+     11,
+     9,
+     9,
+     9
+    ],
+    "carried": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "round": 2,
+    "fail_mean": 1.8,
+    "fail_min": 0,
+    "fail_max": 4,
+    "per_seed": [
+     1,
+     4,
+     0,
+     1,
+     3
+    ],
+    "carried": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "round": 3,
+    "fail_mean": 0.8,
+    "fail_min": 0,
+    "fail_max": 3,
+    "per_seed": [
+     0,
+     0,
+     1,
+     0,
+     3
+    ],
+    "carried": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "round": 4,
+    "fail_mean": 1.4,
+    "fail_min": 0,
+    "fail_max": 7,
+    "per_seed": [
+     0,
+     0,
+     0,
+     7,
+     0
+    ],
+    "carried": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "round": 5,
+    "fail_mean": 0.0,
+    "fail_min": 0,
+    "fail_max": 0,
+    "per_seed": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "carried": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "round": 6,
+    "fail_mean": 0.0,
+    "fail_min": 0,
+    "fail_max": 0,
+    "per_seed": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "carried": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "round": 7,
+    "fail_mean": 0.4,
+    "fail_min": 0,
+    "fail_max": 1,
+    "per_seed": [
+     0,
+     1,
+     0,
+     1,
+     0
+    ],
+    "carried": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "round": 8,
+    "fail_mean": 0.4,
+    "fail_min": 0,
+    "fail_max": 1,
+    "per_seed": [
+     0,
+     1,
+     1,
+     0,
+     0
+    ],
+    "carried": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "round": 9,
+    "fail_mean": 0.2,
+    "fail_min": 0,
+    "fail_max": 1,
+    "per_seed": [
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "carried": [
+     true,
+     false,
+     false,
+     true,
+     true
+    ]
+   },
+   {
+    "round": 10,
+    "fail_mean": 0.0,
+    "fail_min": 0,
+    "fail_max": 0,
+    "per_seed": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "carried": [
+     true,
+     true,
+     false,
+     true,
+     true
+    ]
+   }
+  ],
+  "ler": {
+   "0.001": {
+    "shots": 2000000,
+    "orig_fail": 117,
+    "orig_ci": [
+     4.881687658312124e-05,
+     7.010369499424487e-05
+    ],
+    "ft_fail_mean": 113.8,
+    "ft_fail_min": 112,
+    "ft_fail_max": 116,
+    "ft_ci_min_lo": 4.654488239938167e-05,
+    "ft_ci_max_hi": 6.955848825182074e-05,
+    "min_mcnemar_p": 0.4048728942871094
+   },
+   "0.002": {
+    "shots": 1000000,
+    "orig_fail": 536,
+    "orig_ci": [
+     0.0004925131440506718,
+     0.0005833243230121148
+    ],
+    "ft_fail_mean": 541.2,
+    "ft_fail_min": 530,
+    "ft_fail_max": 554,
+    "ft_ci_min_lo": 0.00048676742543917313,
+    "ft_ci_max_hi": 0.0006020786086332359,
+    "min_mcnemar_p": 0.11093931188461267
+   },
+   "0.003": {
+    "shots": 1000000,
+    "orig_fail": 1948,
+    "orig_ci": [
+     0.0018634697373004852,
+     0.002036356881125577
+    ],
+    "ft_fail_mean": 1942.8,
+    "ft_fail_min": 1926,
+    "ft_fail_max": 1960,
+    "ft_ci_min_lo": 0.0018419581496545386,
+    "ft_ci_max_hi": 0.0020486220274721907,
+    "min_mcnemar_p": 0.3008511621307769
+   },
+   "0.004": {
+    "shots": 1000000,
+    "orig_fail": 4742,
+    "orig_ci": [
+     0.00460923991225037,
+     0.0048785652393973575
+    ],
+    "ft_fail_mean": 4727.8,
+    "ft_fail_min": 4705,
+    "ft_fail_max": 4750,
+    "ft_ci_min_lo": 0.004572763843539438,
+    "ft_ci_max_hi": 0.0048866781875904364,
+    "min_mcnemar_p": 0.2654250599200759
+   }
+  },
+  "rounds_mean": 8.6,
+  "rounds_range": [
+   8,
+   10
+  ],
+  "wall_min_mean": 40.40527071873347,
+  "wall_min_range": [
+   32.41070713996887,
+   44.28902899424235
+  ],
+  "certified_seeds": 5
+ },
+ "d5_plain": {
+  "n_seeds": 4,
+  "seeds": [
+   {
+    "seed": 1,
+    "rounds": 8,
+    "stop": "max rounds",
+    "final_fail_w1": 0,
+    "final_fail_w2": 48,
+    "deff_certified_lower": 2,
+    "per_round_fail": [
+     27,
+     48,
+     39,
+     37,
+     45,
+     48,
+     44,
+     51,
+     48
+    ],
+    "wall_min": 33.38477439085643,
+    "wall_min_incl_eval": 37.914026113351184,
+    "train_min": 25.487704026699067,
+    "enum_min": 7.886298708120981,
+    "attack_min": 0.0,
+    "hard_final": 0,
+    "ler": {
+     "0.001": {
+      "shots": 2000000,
+      "orig_fail": 117,
+      "ft_fail": 113,
+      "orig_ci": [
+       4.881687658312124e-05,
+       7.010369499424487e-05
+      ],
+      "ft_ci": [
+       4.6998883603493765e-05,
+       6.79216956570576e-05
+      ],
+      "orig_only": 11,
+      "ft_only": 7,
+      "mcnemar_p": 0.480682373046875
+     },
+     "0.002": {
+      "shots": 1000000,
+      "orig_fail": 536,
+      "ft_fail": 544,
+      "orig_ci": [
+       0.0004925131440506718,
+       0.0005833243230121148
+      ],
+      "ft_ci": [
+       0.0005001763053014448,
+       0.0005916611002959778
+      ],
+      "orig_only": 40,
+      "ft_only": 48,
+      "mcnemar_p": 0.45574127943791326
+     },
+     "0.003": {
+      "shots": 1000000,
+      "orig_fail": 1948,
+      "ft_fail": 1893,
+      "orig_ci": [
+       0.0018634697373004852,
+       0.002036356881125577
+      ],
+      "ft_ci": [
+       0.0018096960557448607,
+       0.001980130985255578
+      ],
+      "orig_only": 222,
+      "ft_only": 167,
+      "mcnemar_p": 0.006111382904868799
+     },
+     "0.004": {
+      "shots": 1000000,
+      "orig_fail": 4742,
+      "ft_fail": 4686,
+      "orig_ci": [
+       0.00460923991225037,
+       0.0048785652393973575
+      ],
+      "ft_ci": [
+       0.004554033701018227,
+       0.00482177188088705
+      ],
+      "orig_only": 477,
+      "ft_only": 421,
+      "mcnemar_p": 0.06639056387689492
+     }
+    }
+   },
+   {
+    "seed": 2,
+    "rounds": 8,
+    "stop": "max rounds",
+    "final_fail_w1": 0,
+    "final_fail_w2": 37,
+    "deff_certified_lower": 2,
+    "per_round_fail": [
+     27,
+     28,
+     42,
+     32,
+     32,
+     47,
+     33,
+     30,
+     37
+    ],
+    "wall_min": 28.01316899061203,
+    "wall_min_incl_eval": 35.76416143576304,
+    "train_min": 20.926913686593373,
+    "enum_min": 7.076255710919698,
+    "attack_min": 0.0,
+    "hard_final": 0,
+    "ler": {
+     "0.001": {
+      "shots": 2000000,
+      "orig_fail": 117,
+      "ft_fail": 113,
+      "orig_ci": [
+       4.881687658312124e-05,
+       7.010369499424487e-05
+      ],
+      "ft_ci": [
+       4.6998883603493765e-05,
+       6.79216956570576e-05
+      ],
+      "orig_only": 14,
+      "ft_only": 10,
+      "mcnemar_p": 0.5412561893463135
+     },
+     "0.002": {
+      "shots": 1000000,
+      "orig_fail": 536,
+      "ft_fail": 535,
+      "orig_ci": [
+       0.0004925131440506718,
+       0.0005833243230121148
+      ],
+      "ft_ci": [
+       0.0004915554251049198,
+       0.0005822820496410372
+      ],
+      "orig_only": 47,
+      "ft_only": 46,
+      "mcnemar_p": 1.0
+     },
+     "0.003": {
+      "shots": 1000000,
+      "orig_fail": 1948,
+      "ft_fail": 1908,
+      "orig_ci": [
+       0.0018634697373004852,
+       0.002036356881125577
+      ],
+      "ft_ci": [
+       0.0018243598491044003,
+       0.0019954670766484813
+      ],
+      "orig_only": 217,
+      "ft_only": 177,
+      "mcnemar_p": 0.04930051791568975
+     },
+     "0.004": {
+      "shots": 1000000,
+      "orig_fail": 4742,
+      "ft_fail": 4664,
+      "orig_ci": [
+       0.00460923991225037,
+       0.0048785652393973575
+      ],
+      "ft_ci": [
+       0.004532346861375074,
+       0.004799458889559952
+      ],
+      "orig_only": 547,
+      "ft_only": 469,
+      "mcnemar_p": 0.015663433299567025
+     }
+    }
+   },
+   {
+    "seed": 3,
+    "rounds": 8,
+    "stop": "max rounds",
+    "final_fail_w1": 0,
+    "final_fail_w2": 30,
+    "deff_certified_lower": 2,
+    "per_round_fail": [
+     27,
+     36,
+     30,
+     38,
+     32,
+     39,
+     36,
+     43,
+     30
+    ],
+    "wall_min": 24.606621686617533,
+    "wall_min_incl_eval": 30.913880427678425,
+    "train_min": 17.949900817871093,
+    "enum_min": 6.64286037683487,
+    "attack_min": 0.0,
+    "hard_final": 0,
+    "ler": {
+     "0.001": {
+      "shots": 2000000,
+      "orig_fail": 117,
+      "ft_fail": 114,
+      "orig_ci": [
+       4.881687658312124e-05,
+       7.010369499424487e-05
+      ],
+      "ft_ci": [
+       4.7453086218094954e-05,
+       6.84674911216601e-05
+      ],
+      "orig_only": 9,
+      "ft_only": 6,
+      "mcnemar_p": 0.60723876953125
+     },
+     "0.002": {
+      "shots": 1000000,
+      "orig_fail": 536,
+      "ft_fail": 536,
+      "orig_ci": [
+       0.0004925131440506718,
+       0.0005833243230121148
+      ],
+      "ft_ci": [
+       0.0004925131440506718,
+       0.0005833243230121148
+      ],
+      "orig_only": 36,
+      "ft_only": 36,
+      "mcnemar_p": 1.0
+     },
+     "0.003": {
+      "shots": 1000000,
+      "orig_fail": 1948,
+      "ft_fail": 1928,
+      "orig_ci": [
+       0.0018634697373004852,
+       0.002036356881125577
+      ],
+      "ft_ci": [
+       0.0018439136330575577,
+       0.0020159131390319143
+      ],
+      "orig_only": 199,
+      "ft_only": 179,
+      "mcnemar_p": 0.32844831700960236
+     },
+     "0.004": {
+      "shots": 1000000,
+      "orig_fail": 4742,
+      "ft_fail": 4681,
+      "orig_ci": [
+       0.00460923991225037,
+       0.0048785652393973575
+      ],
+      "ft_ci": [
+       0.004549104808279373,
+       0.004816700812041756
+      ],
+      "orig_only": 503,
+      "ft_only": 442,
+      "mcnemar_p": 0.050904467820664615
+     }
+    }
+   },
+   {
+    "seed": 4,
+    "rounds": 8,
+    "stop": "max rounds",
+    "final_fail_w1": 0,
+    "final_fail_w2": 31,
+    "deff_certified_lower": 2,
+    "per_round_fail": [
+     27,
+     37,
+     49,
+     52,
+     44,
+     59,
+     33,
+     41,
+     31
+    ],
+    "wall_min": 31.014411437511445,
+    "wall_min_incl_eval": 36.707210238774614,
+    "train_min": 22.96345108350118,
+    "enum_min": 8.035705296198527,
+    "attack_min": 0.0,
+    "hard_final": 0,
+    "ler": {
+     "0.001": {
+      "shots": 2000000,
+      "orig_fail": 117,
+      "ft_fail": 116,
+      "orig_ci": [
+       4.881687658312124e-05,
+       7.010369499424487e-05
+      ],
+      "ft_ci": [
+       4.83620852463417e-05,
+       6.955848825182074e-05
+      ],
+      "orig_only": 9,
+      "ft_only": 8,
+      "mcnemar_p": 1.0
+     },
+     "0.002": {
+      "shots": 1000000,
+      "orig_fail": 536,
+      "ft_fail": 533,
+      "orig_ci": [
+       0.0004925131440506718,
+       0.0005833243230121148
+      ],
+      "ft_ci": [
+       0.0004896401058920224,
+       0.0005801973842202757
+      ],
+      "orig_only": 42,
+      "ft_only": 39,
+      "mcnemar_p": 0.8243132151052077
+     },
+     "0.003": {
+      "shots": 1000000,
+      "orig_fail": 1948,
+      "ft_fail": 1894,
+      "orig_ci": [
+       0.0018634697373004852,
+       0.002036356881125577
+      ],
+      "ft_ci": [
+       0.00181067360041168,
+       0.0019811534329055884
+      ],
+      "orig_only": 217,
+      "ft_only": 163,
+      "mcnemar_p": 0.006475477330164274
+     },
+     "0.004": {
+      "shots": 1000000,
+      "orig_fail": 4742,
+      "ft_fail": 4642,
+      "orig_ci": [
+       0.00460923991225037,
+       0.0048785652393973575
+      ],
+      "ft_ci": [
+       0.004510660771310739,
+       0.004777145148654039
+      ],
+      "orig_only": 493,
+      "ft_only": 393,
+      "mcnemar_p": 0.0008711714124116669
+     }
+    }
+   }
+  ],
+  "per_round": [
+   {
+    "round": 0,
+    "fail_mean": 27.0,
+    "fail_min": 27,
+    "fail_max": 27,
+    "per_seed": [
+     27,
+     27,
+     27,
+     27
+    ],
+    "carried": [
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "round": 1,
+    "fail_mean": 37.25,
+    "fail_min": 28,
+    "fail_max": 48,
+    "per_seed": [
+     48,
+     28,
+     36,
+     37
+    ],
+    "carried": [
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "round": 2,
+    "fail_mean": 40.0,
+    "fail_min": 30,
+    "fail_max": 49,
+    "per_seed": [
+     39,
+     42,
+     30,
+     49
+    ],
+    "carried": [
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "round": 3,
+    "fail_mean": 39.75,
+    "fail_min": 32,
+    "fail_max": 52,
+    "per_seed": [
+     37,
+     32,
+     38,
+     52
+    ],
+    "carried": [
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "round": 4,
+    "fail_mean": 38.25,
+    "fail_min": 32,
+    "fail_max": 45,
+    "per_seed": [
+     45,
+     32,
+     32,
+     44
+    ],
+    "carried": [
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "round": 5,
+    "fail_mean": 48.25,
+    "fail_min": 39,
+    "fail_max": 59,
+    "per_seed": [
+     48,
+     47,
+     39,
+     59
+    ],
+    "carried": [
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "round": 6,
+    "fail_mean": 36.5,
+    "fail_min": 33,
+    "fail_max": 44,
+    "per_seed": [
+     44,
+     33,
+     36,
+     33
+    ],
+    "carried": [
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "round": 7,
+    "fail_mean": 41.25,
+    "fail_min": 30,
+    "fail_max": 51,
+    "per_seed": [
+     51,
+     30,
+     43,
+     41
+    ],
+    "carried": [
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "round": 8,
+    "fail_mean": 36.5,
+    "fail_min": 30,
+    "fail_max": 48,
+    "per_seed": [
+     48,
+     37,
+     30,
+     31
+    ],
+    "carried": [
+     false,
+     false,
+     false,
+     false
+    ]
+   }
+  ],
+  "ler": {
+   "0.001": {
+    "shots": 2000000,
+    "orig_fail": 117,
+    "orig_ci": [
+     4.881687658312124e-05,
+     7.010369499424487e-05
+    ],
+    "ft_fail_mean": 114.0,
+    "ft_fail_min": 113,
+    "ft_fail_max": 116,
+    "ft_ci_min_lo": 4.6998883603493765e-05,
+    "ft_ci_max_hi": 6.955848825182074e-05,
+    "min_mcnemar_p": 0.480682373046875
+   },
+   "0.002": {
+    "shots": 1000000,
+    "orig_fail": 536,
+    "orig_ci": [
+     0.0004925131440506718,
+     0.0005833243230121148
+    ],
+    "ft_fail_mean": 537.0,
+    "ft_fail_min": 533,
+    "ft_fail_max": 544,
+    "ft_ci_min_lo": 0.0004896401058920224,
+    "ft_ci_max_hi": 0.0005916611002959778,
+    "min_mcnemar_p": 0.45574127943791326
+   },
+   "0.003": {
+    "shots": 1000000,
+    "orig_fail": 1948,
+    "orig_ci": [
+     0.0018634697373004852,
+     0.002036356881125577
+    ],
+    "ft_fail_mean": 1905.75,
+    "ft_fail_min": 1893,
+    "ft_fail_max": 1928,
+    "ft_ci_min_lo": 0.0018096960557448607,
+    "ft_ci_max_hi": 0.0020159131390319143,
+    "min_mcnemar_p": 0.006111382904868799
+   },
+   "0.004": {
+    "shots": 1000000,
+    "orig_fail": 4742,
+    "orig_ci": [
+     0.00460923991225037,
+     0.0048785652393973575
+    ],
+    "ft_fail_mean": 4668.25,
+    "ft_fail_min": 4642,
+    "ft_fail_max": 4686,
+    "ft_ci_min_lo": 0.004510660771310739,
+    "ft_ci_max_hi": 0.00482177188088705,
+    "min_mcnemar_p": 0.0008711714124116669
+   }
+  },
+  "rounds_mean": 8.0,
+  "rounds_range": [
+   8,
+   8
+  ],
+  "wall_min_mean": 29.25474412639936,
+  "wall_min_range": [
+   24.606621686617533,
+   33.38477439085643
+  ],
+  "certified_seeds": 0
+ },
  "d7_certified": {
   "n_seeds": 3,
   "seeds": [

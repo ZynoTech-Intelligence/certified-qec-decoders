@@ -1,0 +1,172 @@
+{
+ "0": {
+  "round": 2,
+  "cert_fail": 39,
+  "ler": {
+   "0.001": {
+    "shots": 2000000,
+    "orig_fail": 117,
+    "ft_fail": 117,
+    "orig_only": 10,
+    "ft_only": 10
+   },
+   "0.002": {
+    "shots": 1000000,
+    "orig_fail": 536,
+    "ft_fail": 533,
+    "orig_only": 40,
+    "ft_only": 37
+   },
+   "0.003": {
+    "shots": 1000000,
+    "orig_fail": 1948,
+    "ft_fail": 1934,
+    "orig_only": 188,
+    "ft_only": 174
+   },
+   "0.004": {
+    "shots": 1000000,
+    "orig_fail": 4742,
+    "ft_fail": 4692,
+    "orig_only": 489,
+    "ft_only": 439
+   }
+  }
+ },
+ "1": {
+  "round": 4,
+  "cert_fail": 45,
+  "ler": {
+   "0.001": {
+    "shots": 2000000,
+    "orig_fail": 117,
+    "ft_fail": 115,
+    "orig_only": 9,
+    "ft_only": 7
+   },
+   "0.002": {
+    "shots": 1000000,
+    "orig_fail": 536,
+    "ft_fail": 537,
+    "orig_only": 40,
+    "ft_only": 41
+   },
+   "0.003": {
+    "shots": 1000000,
+    "orig_fail": 1948,
+    "ft_fail": 1926,
+    "orig_only": 198,
+    "ft_only": 176
+   },
+   "0.004": {
+    "shots": 1000000,
+    "orig_fail": 4742,
+    "ft_fail": 4697,
+    "orig_only": 456,
+    "ft_only": 411
+   }
+  }
+ },
+ "2": {
+  "round": 3,
+  "cert_fail": 32,
+  "ler": {
+   "0.001": {
+    "shots": 2000000,
+    "orig_fail": 117,
+    "ft_fail": 115,
+    "orig_only": 9,
+    "ft_only": 7
+   },
+   "0.002": {
+    "shots": 1000000,
+    "orig_fail": 536,
+    "ft_fail": 529,
+    "orig_only": 37,
+    "ft_only": 30
+   },
+   "0.003": {
+    "shots": 1000000,
+    "orig_fail": 1948,
+    "ft_fail": 1897,
+    "orig_only": 169,
+    "ft_only": 118
+   },
+   "0.004": {
+    "shots": 1000000,
+    "orig_fail": 4742,
+    "ft_fail": 4649,
+    "orig_only": 422,
+    "ft_only": 329
+   }
+  }
+ },
+ "3": {
+  "round": 2,
+  "cert_fail": 30,
+  "ler": {
+   "0.001": {
+    "shots": 2000000,
+    "orig_fail": 117,
+    "ft_fail": 111,
+    "orig_only": 12,
+    "ft_only": 6
+   },
+   "0.002": {
+    "shots": 1000000,
+    "orig_fail": 536,
+    "ft_fail": 539,
+    "orig_only": 41,
+    "ft_only": 44
+   },
+   "0.003": {
+    "shots": 1000000,
+    "orig_fail": 1948,
+    "ft_fail": 1905,
+    "orig_only": 191,
+    "ft_only": 148
+   },
+   "0.004": {
+    "shots": 1000000,
+    "orig_fail": 4742,
+    "ft_fail": 4694,
+    "orig_only": 447,
+    "ft_only": 399
+   }
+  }
+ },
+ "4": {
+  "round": 4,
+  "cert_fail": 44,
+  "ler": {
+   "0.001": {
+    "shots": 2000000,
+    "orig_fail": 117,
+    "ft_fail": 117,
+    "orig_only": 10,
+    "ft_only": 10
+   },
+   "0.002": {
+    "shots": 1000000,
+    "orig_fail": 536,
+    "ft_fail": 530,
+    "orig_only": 40,
+    "ft_only": 34
+   },
+   "0.003": {
+    "shots": 1000000,
+    "orig_fail": 1948,
+    "ft_fail": 1930,
+    "orig_only": 184,
+    "ft_only": 166
+   },
+   "0.004": {
+    "shots": 1000000,
+    "orig_fail": 4742,
+    "ft_fail": 4623,
+    "orig_only": 481,
+    "ft_only": 362
+   }
+  }
+ }
+}

@@ -88,8 +88,19 @@ for k, v in arms.items():
 if not (FL / "common.npz").exists():
     json.dump(out, open(ROOT / "results/phase4_stats.json", "w"), indent=1); sys.exit()
 C = dict(np.load(FL / "common.npz"))
-tags = [t for t in ("s0", "s1", "s2", "trip_s0", "trip_s1", "plain_s0", "plain_s1", "plain_s2")
-        if (FL / f"{t}.npz").exists() and "checked" in np.load(FL / f"{t}.npz")]
+def complete(t):
+    """Use a per-network flag file only if every chunk is present. The 'checked' flag of 49 is NOT required:
+    49 ran the network on CPU, 44 on CUDA, so per-stratum GNN counts differ slightly (logits near 0 flip);
+    all decoders here are compared on the flags of the same file, i.e. on identical sets."""
+    f = FL / f"{t}.npz"
+    if not f.exists():
+        return False
+    keys = set(np.load(f).files)
+    return all(f"gnn_{w}_{k}" in keys and f"gnn_wt_{w}_{k}" in keys for (w, k) in chunks)
+
+
+tags = [t for t in ("s0", "s1", "s2", "trip_s0", "trip_s1", "plain_s0", "plain_s1", "plain_s2") if complete(t)]
+print("complete flag files:", tags, flush=True)
 M = {t: dict(np.load(FL / f"{t}.npz")) for t in tags}
 
 

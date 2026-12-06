@@ -207,6 +207,7 @@ def main():
                   + " ".join(f"w{ww}:{v['n']//1000}k G{v[str(P0)]['n_fail']['GNN']}/M{v[str(P0)]['n_fail']['MWPM']}"
                              for ww, v in sorted(acc.items(), key=lambda x: int(x[0]))), flush=True)
     save(st, CKPT)
+    st['note'] = "The guard is NOT run in this script: the 'GNN+guard' columns, 'found_guard' and 'guard_changed' are the plain GNN (guard_changed is always 0). Guard3 results for these networks come from 49_strat_flags.py and 53_phase4_stats.py."
     save(st, OUT)
     print("DONE", flush=True)
 

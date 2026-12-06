@@ -107,7 +107,8 @@ for d in (5, 7):
         continue
     L.append(f"{d} & released & & no & & & " + " & ".join(f"{out[k0]['ler'][p]['orig_fail']:,}".replace(",", "{,}")
                                                            for p in sorted(out[k0]['ler'], key=float)) + r" \\")
-    for k, name in ((f"d{d}_attack", "attack-only"), (f"d{d}_certified", "certified"), (f"d{d}_certified_min8", "certified, $\\geq$8 rounds")):
+    for k, name in ((f"d{d}_attack", "attack-only"), (f"d{d}_certified", "certified"), (f"d{d}_certified_min8", "certified, $\\geq$8 rounds"),
+                      (f"d{d}_attack_min8", "attack-only, $\\geq$8 rounds"), (f"d{d}_plain", "plain fine-tuning")):
         if k not in out:
             continue
         v = out[k]
