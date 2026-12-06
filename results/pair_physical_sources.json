@@ -1,0 +1,331 @@
+{
+ "d5": {
+  "n_pairs": 27,
+  "pairs_sharing_a_channel": 0,
+  "note": "decompose_errors=False: each physical Pauli term maps to one mechanism, so no single physical term produces a failing pair; shared channel = two mutually exclusive terms of one channel",
+  "rows": [
+   {
+    "pair": [
+     66,
+     82
+    ],
+    "n_terms_a": 1,
+    "n_terms_b": 1,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     66,
+     311
+    ],
+    "n_terms_a": 1,
+    "n_terms_b": 1,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     66,
+     330
+    ],
+    "n_terms_a": 1,
+    "n_terms_b": 2,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     74,
+     311
+    ],
+    "n_terms_a": 2,
+    "n_terms_b": 1,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     74,
+     330
+    ],
+    "n_terms_a": 2,
+    "n_terms_b": 2,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     74,
+     342
+    ],
+    "n_terms_a": 2,
+    "n_terms_b": 1,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     107,
+     432
+    ],
+    "n_terms_a": 1,
+    "n_terms_b": 1,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     107,
+     449
+    ],
+    "n_terms_a": 1,
+    "n_terms_b": 2,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     113,
+     432
+    ],
+    "n_terms_a": 2,
+    "n_terms_b": 1,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     113,
+     449
+    ],
+    "n_terms_a": 2,
+    "n_terms_b": 2,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     159,
+     311
+    ],
+    "n_terms_a": 1,
+    "n_terms_b": 1,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     241,
+     763
+    ],
+    "n_terms_a": 2,
+    "n_terms_b": 1,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     253,
+     432
+    ],
+    "n_terms_a": 1,
+    "n_terms_b": 1,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     594,
+     734
+    ],
+    "n_terms_a": 1,
+    "n_terms_b": 1,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     667,
+     1161
+    ],
+    "n_terms_a": 2,
+    "n_terms_b": 2,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     679,
+     846
+    ],
+    "n_terms_a": 1,
+    "n_terms_b": 1,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     1002,
+     1142
+    ],
+    "n_terms_a": 1,
+    "n_terms_b": 1,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     1075,
+     1512
+    ],
+    "n_terms_a": 2,
+    "n_terms_b": 1,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     1075,
+     1515
+    ],
+    "n_terms_a": 2,
+    "n_terms_b": 2,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     1087,
+     1254
+    ],
+    "n_terms_a": 1,
+    "n_terms_b": 1,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     1409,
+     1506
+    ],
+    "n_terms_a": 1,
+    "n_terms_b": 1,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     1417,
+     1512
+    ],
+    "n_terms_a": 1,
+    "n_terms_b": 1,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     1417,
+     1515
+    ],
+    "n_terms_a": 1,
+    "n_terms_b": 2,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     1446,
+     1542
+    ],
+    "n_terms_a": 1,
+    "n_terms_b": 1,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     1446,
+     1545
+    ],
+    "n_terms_a": 1,
+    "n_terms_b": 2,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     1472,
+     1580
+    ],
+    "n_terms_a": 1,
+    "n_terms_b": 1,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     1472,
+     1586
+    ],
+    "n_terms_a": 1,
+    "n_terms_b": 1,
+    "shared_channels": 0
+   }
+  ]
+ },
+ "d7": {
+  "n_pairs": 8,
+  "pairs_sharing_a_channel": 0,
+  "note": "decompose_errors=False: each physical Pauli term maps to one mechanism, so no single physical term produces a failing pair; shared channel = two mutually exclusive terms of one channel",
+  "rows": [
+   {
+    "pair": [
+     38,
+     839
+    ],
+    "n_terms_a": 2,
+    "n_terms_b": 2,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     39,
+     839
+    ],
+    "n_terms_a": 2,
+    "n_terms_b": 2,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     92,
+     1530
+    ],
+    "n_terms_a": 1,
+    "n_terms_b": 1,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     897,
+     1038
+    ],
+    "n_terms_a": 2,
+    "n_terms_b": 2,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     2728,
+     5508
+    ],
+    "n_terms_a": 2,
+    "n_terms_b": 2,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     3469,
+     4354
+    ],
+    "n_terms_a": 3,
+    "n_terms_b": 3,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     3469,
+     4570
+    ],
+    "n_terms_a": 3,
+    "n_terms_b": 3,
+    "shared_channels": 0
+   },
+   {
+    "pair": [
+     3470,
+     3664
+    ],
+    "n_terms_a": 2,
+    "n_terms_b": 2,
+    "shared_channels": 0
+   }
+  ]
+ }
+}

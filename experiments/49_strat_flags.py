@@ -145,7 +145,11 @@ elif A.stage == "model":
     st = load_npz(CK)
     sj = json.load(open(ROOT / f"results/stratified_d7_cert_{A.tag}.json"))
     found = {}
+    # released network (tag "released"): script 31 kept the GNN failing list only for w=3, so w=4 is run on the network.
+    NET_W = (4,) if A.tag == "released" else ()
     for w in (3, 4):
+        if w in NET_W:
+            found[w] = set(); continue
         lst = sj["strata"][str(w)]["found_guard"]
         assert len(lst) == sj["strata"][str(w)][str(P0)]["n_fail"]["GNN"], "found list != GNN fails"
         found[w] = {tuple(x) for x in lst}
@@ -159,7 +163,7 @@ elif A.stage == "model":
         if f"gnn_{key}" in st:
             continue
         sets, s, y = gen(w, k)
-        if w <= 4:
+        if w <= 4 and w not in NET_W:
             fl = np.array([tuple(x) in found[w] for x in sets.tolist()]) if found[w] else np.zeros(CHUNK, bool)
         else:
             with torch.no_grad():
