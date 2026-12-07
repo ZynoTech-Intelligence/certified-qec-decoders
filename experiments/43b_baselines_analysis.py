@@ -47,7 +47,7 @@ for m in NAMES:
     hi = [out[m][b]["hi"] / 27 for b in BUD]
     ax.plot(BUD, y, "o-", ms=3, lw=1.1, color=cols[m], label=NAMES[m])
     ax.fill_between(BUD, lo, hi, color=cols[m], alpha=0.15, lw=0)
-ax.set_xscale("log"); ax.set_ylim(0, 1)
+ax.set_xscale("log"); ax.set_ylim(0, 1); from matplotlib.ticker import NullFormatter, LogLocator; ax.xaxis.set_minor_formatter(NullFormatter()); ax.set_xticks([2e4, 1e5, 4e5]); ax.set_xticklabels([r"$2\times10^4$", r"$10^5$", r"$4\times10^5$"])
 ax.set_xlabel("decoder calls (all pairs: 1.4M)"); ax.set_ylabel("recall of the 27 failing pairs")
 ax.legend(frameon=False, fontsize=6, loc="upper left")
 fig.tight_layout()

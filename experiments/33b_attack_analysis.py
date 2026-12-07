@@ -99,7 +99,7 @@ for ax, m, letter in zip(axs, ("lange_d5", "nvidia_fast", "nvidia_accurate"), "a
         mu = np.array([a.mean() for a in arr]); lo = np.array([a.min() for a in arr]); hi = np.array([a.max() for a in arr])
         ax.fill_between(Bs, lo, hi, color=col[meth], alpha=0.15, lw=0)
         ax.plot(Bs, mu, marker=mk[meth], color=col[meth], ms=3.5, mec="white", mew=0.4, label=names[meth])
-    ax.set_xscale("log"); ax.set_title(f"{mod[m].replace('$', '')} ({tgt[m]} pairs)")
+    ax.set_xscale("log"); ax.set_title(f"{mod[m].replace('$', '')} ({tgt[m]} pairs)"); from matplotlib.ticker import NullFormatter, LogLocator; ax.xaxis.set_minor_formatter(NullFormatter()); ax.set_xticks([2e4, 1e5, 4e5]); ax.set_xticklabels([r"$2\times10^4$", r"$10^5$", r"$4\times10^5$"])
     ax.set_xlabel("decoder calls")
     ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
     panel(ax, letter)
