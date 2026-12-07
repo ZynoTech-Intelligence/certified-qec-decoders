@@ -1,5 +1,7 @@
 <div align="center">
 
+<a href="https://zynotech.io"><img src="assets/zynotech_wordmark.png" width="280" alt="ZynoTech"></a>
+
 # Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders
 
 **Kazi Mahathir Rahman** · **Kazi Yeasir Arafat**
