@@ -8,7 +8,7 @@
 
 ZynoTech Intelligence
 
-[![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b.svg)](#citation)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.11630-b31b1b.svg)](https://arxiv.org/abs/2612.11630)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/)
 [![Stim](https://img.shields.io/badge/simulator-Stim-orange.svg)](https://github.com/quantumlib/Stim)
@@ -148,14 +148,17 @@ The full table, with the paper's section and table numbers, is in the reproducib
 
 ## Citation
 
-The arXiv identifier will be added here once the paper is announced.
+Paper: [arXiv:2612.11630](https://arxiv.org/abs/2612.11630)
 
 ```bibtex
 @misc{rahman2026certified,
-  title  = {Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders},
-  author = {Rahman, Kazi Mahathir and Arafat, Kazi Yeasir},
-  year   = {2026},
-  note   = {ZynoTech Intelligence}
+  title         = {Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders},
+  author        = {Rahman, Kazi Mahathir and Arafat, Kazi Yeasir},
+  year          = {2026},
+  eprint        = {2612.11630},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2612.11630}
 }
 ```
 
